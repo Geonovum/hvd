@@ -30,9 +30,7 @@ In de paragraaf Beschikbaar stellen – Overige documentatie is te lezen dat er 
 <li>Een verwijzing naar de verplichte documentatie, zoals gebruiksvoorwaarden, kwaliteit van de service, API documentatie, documentatie van de datasets etc.  </li>
 </ul>
 
-Deze elementen zijn ook opgenomen in [DCAT-AP-HVD](https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/). Als de metadata voldoen aan DCAT-AP-HVD en beschikbaar zijn op [het Europese dataportaal](https://data.europa.eu/), wordt voldaan aan de minimale metadata-eisen voor opname in de Europese HVD-rapportage. Dit betekent echter niet automatisch dat aan alle vereisten van de Uitvoeringsverordening HVD is voldaan.
-
-Voor de Europese monitoring en rapportage is het belangrijk dat HVD-datasets op data.europa.eu correct als HVD herkenbaar en vindbaar zijn. Hiervoor moeten de metadata de vereiste HVD-aanduiding en de meest specifieke toepasselijke HVD-categorie bevatten. Ook de titel en beschrijving van de dataset en de verwijzingen naar beschikbare API's en bulkdownloads zijn van belang. Zie hoofdstuk 11 voor meer informatie over de monitoring en rapportage.<br/>
+Deze elementen zijn ook opgenomen in [DCAT-AP-HVD](https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/). 
 
 ### Metadata standaarden {#2E19E63B}
 
