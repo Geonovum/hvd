@@ -141,9 +141,1227 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 .hljs-strong{font-weight:700}
 .hljs-link{text-decoration:underline}
 </style>
+<style>
+
+  .sidelabel {
+    position: fixed;
+    -webkit-transform-origin: top right;
+    right: 100%;
+    top: 0;
+    -webkit-transform: rotate(-90deg);
+    padding: 4px 50px 4px 10px;
+    color: white;
+    white-space: nowrap;
+    z-index: 1;
+    background-color: #80CC28;
+  }
+</style>
+<script type="text/javascript">
+   /* Any custom mermaid.js scripts will go here. */
+  </script>
+<style>
+
+  /* Any custom mermaid.js scripts will go here. */
+  }
+</style>
 <script id="initialUserConfig" type="application/json">{
+  "nl_organisationName": "Geonovum",
+  "nl_organisationStylesURL": "https://tools.geostandaarden.nl/respec/style/",
+  "nl_organisationPublishURL": "https://docs.geostandaarden.nl/",
+  "logos": [
+    {
+      "src": "https://docs.geostandaarden.nl/media/Geonovum.svg",
+      "alt": "Geonovum",
+      "id": "Geonovum",
+      "height": 67,
+      "width": 132,
+      "url": "https://www.geonovum.nl/geo-standaarden",
+      "ico": "https://docs.geostandaarden.nl/media/Geonovum.ico"
+    }
+  ],
+  "postProcess": [
+    null,
+    null
+  ],
+  "latestVersion": [
+    "nl_organisationPublishURL",
+    "pubDomain",
+    "/",
+    "shortName",
+    "/"
+  ],
+  "thisVersion": [
+    "nl_organisationPublishURL",
+    "pubDomain",
+    "/",
+    "specStatus",
+    "-",
+    "specType",
+    "-",
+    "shortName",
+    "-",
+    "publishDate"
+  ],
+  "prevVersion": [
+    "nl_organisationPublishURL",
+    "pubDomain",
+    "/",
+    "previousMaturity",
+    "-",
+    "specType",
+    "-",
+    "shortName",
+    "-",
+    "previousPublishDate"
+  ],
   "useLogo": true,
   "useLabel": true,
+  "license": "cc-by",
+  "addSectionLinks": true,
+  "localizationStrings": {
+    "en": {
+      "wv": "Editor's draft",
+      "cv": "Candidate recommendation",
+      "vv": "Proposed recommendation",
+      "def": "Recommendation",
+      "ld": "Living document",
+      "no": "Norm",
+      "st": "Standard",
+      "im": "Information model",
+      "pr": "Practical guideline",
+      "hr": "Guide",
+      "wa": "Work process agreement",
+      "al": "General",
+      "bd": "Governance documentation",
+      "bp": "Best practice"
+    },
+    "nl": {
+      "wv": "Werkversie",
+      "cv": "Consultatieversie",
+      "vv": "Versie ter vaststelling",
+      "def": "Vastgestelde versie",
+      "ld": "Levend document",
+      "no": "Norm",
+      "st": "Standaard",
+      "im": "Informatiemodel",
+      "pr": "Praktijkrichtlijn",
+      "hr": "Handreiking",
+      "wa": "Werkafspraak",
+      "al": "Algemeen",
+      "bd": "Beheerdocumentatie",
+      "bp": "Best practice"
+    }
+  },
+  "sotdText": {
+    "nl": {
+      "sotd": "Status van dit document",
+      "def": "Dit is de definitieve versie van dit document. Wijzigingen naar aanleiding van consultaties zijn doorgevoerd.",
+      "wv": "Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen stabiel document.",
+      "cv": "Dit is een consultatieversie.",
+      "vv": "Dit is de definitieve conceptversie van dit document. Wijzigingen naar aanleiding van consultaties zijn doorgevoerd.",
+      "ld": "Dit is een levend document dat regelmatig gewijzigd wordt."
+    },
+    "en": {
+      "sotd": "Status of this document",
+      "def": "This is the definitive version of this document. Edits resulting from consultations have been applied.",
+      "wv": "This is a working draft that can be changed, removed or replaced by other documents at any time. It is not a stable document.",
+      "cv": "This is a stable draft, published for public comment.",
+      "vv": "This is the final draft of this document. Edits resulting from consultations have been applied.",
+      "ld": "This is a living document, which is updated regularly."
+    }
+  },
+  "labelColor": {
+    "def": "#045D9F",
+    "wv": "#EE0000",
+    "cv": "#045D9F",
+    "vv": "#045D9F",
+    "ld": "#80CC28"
+  },
+  "licenses": {
+    "cc0": {
+      "name": "Creative Commons 0 Public Domain Dedication",
+      "short": "CC0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "image": "https://docs.geostandaarden.nl/media/cc-zero.svg"
+    },
+    "cc-by": {
+      "name": "Creative Commons Attribution 4.0 International Public License",
+      "short": "CC-BY",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "image": "https://docs.geostandaarden.nl/media/cc-by.svg"
+    },
+    "cc-by-nd": {
+      "name": "Creative Commons Naamsvermelding-GeenAfgeleideWerken 4.0 Internationaal",
+      "short": "CC-BY-ND",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode.nl",
+      "image": "https://docs.geostandaarden.nl/media/cc-by-nd.svg"
+    }
+  },
+  "localBiblio": {
+    "SemVer": {
+      "href": "https://semver.org",
+      "title": "Semantic Versioning 2.0.0",
+      "authors": [
+        "T. Preston-Werner"
+      ],
+      "date": "June 2013"
+    },
+    "MIM12": {
+      "id": "MIM12",
+      "title": "MIM - Metamodel Informatie Modellering (Versie 1.2)",
+      "href": "https://docs.geostandaarden.nl/mim/def-st-mim-20240613/",
+      "status": "Definitief",
+      "publisher": "Geonovum",
+      "date": "2024-06-13"
+    },
+    "3DTILES": {
+      "title": "3D Tiles Specification 1.0",
+      "href": "http://docs.opengeospatial.org/cs/18-053r2/18-053r2.html",
+      "status": "Approved for public release",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Patrick Cozzi",
+        "Sean Lilley",
+        "Gabby Getz"
+      ],
+      "date": "2019-01-31",
+      "id": "3DTILES"
+    },
+    "adr-mod-geo": {
+      "title": "API Design rules Module: Geospatial",
+      "href": "https://docs.geostandaarden.nl/api/API-Strategie-mod-geo/",
+      "status": "Consultatieversie",
+      "publisher": "Geonovum",
+      "editors": [
+        "Linda van den Brink"
+      ],
+      "authors": [
+        "Pieter Bresters",
+        "Linda van den Brink",
+        "Paul van Genuchten",
+        "George Mathijssen",
+        "Mark Strijker"
+      ],
+      "date": "2022-09-30",
+      "id": "adr-mod-geo"
+    },
+    "CIS10": {
+      "title": "ISO 19123-2:2018 Geographic information — Schema for coverage geometry and functions — Part 2: Coverage implementation schema",
+      "href": "https://www.iso.org/standard/70948.html",
+      "status": "Published",
+      "publisher": "ISD",
+      "date": "2018-10-01",
+      "id": "CIS10"
+    },
+    "CityGML2": {
+      "title": "OGC City Geography Markup Language (CityGML) Encoding Standard",
+      "href": "https://portal.ogc.org/files/?artifact_id=47842",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Gerhard Gröger",
+        "Thomas H. Kolbe",
+        "Claus Nagel",
+        "Karl-Heinz Häfele"
+      ],
+      "date": "2012-04-04",
+      "id": "CityGML2"
+    },
+    "CityGML3": {
+      "title": "OGC City Geography Markup Language (CityGML) Part 1: Conceptual Model Standard v3.0",
+      "href": "https://docs.ogc.org/is/20-010/20-010.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Thomas H. Kolbe",
+        "Tatjana Kutzner",
+        "Carl Stephen Smyth",
+        "Claus Nagel",
+        "Carsten Roensdorf",
+        "Charles Heazel"
+      ],
+      "date": "2021-09-13",
+      "id": "CityGML3"
+    },
+    "CityJSON": {
+      "title": "CityJSON Community Standard 1.0",
+      "href": "https://docs.ogc.org/cs/20-072r2/20-072r2.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Hugo Ledoux"
+      ],
+      "date": "2021-08-13",
+      "id": "CityJSON"
+    },
+    "COVJSON": {
+      "title": "OGC CoverageJSON Community Standard 1.0-draft_0.2.2",
+      "href": "https://portal.ogc.org/files/102051",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Chris Little",
+        "Jon Blower",
+        "Maik Riechert"
+      ],
+      "id": "COVJSON"
+    },
+    "CSW2APISO": {
+      "title": "OpenGIS Catalogue Services Specification 2.0.2 - ISO Metadata Application Profile",
+      "href": "http://portal.opengeospatial.org/files/?artifact_id=21460",
+      "status": [
+        "Adopted specification"
+      ],
+      "publisher": "Open Geospatial Consortium",
+      "id": "CSW2APISO"
+    },
+    "CSWISOAP": {
+      "title": "OGC 07-045r2: OGC Catalogue Services Specification 2.0.2 - ISO Metadata Application Profile: Corrigendum, version 1.0.2",
+      "href": "https://portal.ogc.org/files/80534",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Uwe Voges",
+        "Kristian Senkler"
+      ],
+      "date": "2020-11-19",
+      "id": "CSWISOAP"
+    },
+    "DCAT-AP-2.1.1": {
+      "title": "DCAT Application Profile for data portals in Europe 2.1.1",
+      "href": "https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/solution/dcat-application-profile-data-portals-europe/releases",
+      "publisher": "European Commission",
+      "date": "2022-06-24",
+      "id": "DCAT-AP-2.1.1"
+    },
+    "epsg": {
+      "title": "EPSG Geodetic Parameter Dataset",
+      "href": "https://epsg.org/home.html",
+      "status": "Published",
+      "publisher": "Geodesy Subcommittee of the IOGP Geomatics Committee",
+      "id": "epsg"
+    },
+    "FE20": {
+      "title": "OGC 09-026r2: OGC Filter Encoding 2.0 Encoding Standard - With Corrigendum, Version 2.0.3",
+      "href": "http://docs.opengeospatial.org/is/09-026r2/09-026r2.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "Panagiotis (Peter) A. Vretanos",
+      "date": "2014-08-18",
+      "id": "FE20"
+    },
+    "GeoPackage": {
+      "title": "OGC GeoPackage Encoding Standard - with Corrigendum, v1.3.1",
+      "href": "https://www.geopackage.org/spec131/",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Jeff Yutzler"
+      ],
+      "date": "2021-11-16",
+      "id": "GeoPackage"
+    },
+    "GEOSPARQL11": {
+      "title": "OGC GeoSPARQL - A Geographic Query Language for RDF Data",
+      "href": "https://opengeospatial.github.io/ogc-geosparql/geosparql11/spec.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Nicholas J. Car",
+        "Timo Homburg",
+        "Matthew Perry",
+        "John Herring",
+        "Frans Knibbe",
+        "Simon J.D. Cox",
+        "Joseph Abhayaratna",
+        "Mathias Bonduel"
+      ],
+      "date": "2022",
+      "id": "GEOSPARQL11"
+    },
+    "GeoTIFF": {
+      "title": "OGC GeoTIFF standard v1.1",
+      "href": "http://docs.opengeospatial.org/is/19-008r4/19-008r4.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Emmanuel Devys",
+        "Ted Habermann",
+        "Chuck Heazel",
+        "Roger Lott",
+        "Even Rouault"
+      ],
+      "date": "2019-09-14",
+      "id": "GeoTIFF"
+    },
+    "GIMEG": {
+      "href": "https://docs.geostandaarden.nl/nen3610/gimeg",
+      "publisher": "Geonovum",
+      "status": "Vastgesteld",
+      "authors": [
+        "Linda van den Brink",
+        "Paul Janssen",
+        "Wilko Quak"
+      ],
+      "title": "Geometrie in model en GML",
+      "date": "2021-03-26",
+      "id": "GIMEG"
+    },
+    "GML31": {
+      "title": "OpenGIS® Geography Markup Language (GML) Implementation Specification, v3.1.1",
+      "href": "https://portal.ogc.org/files/?artifact_id=4700",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Simon Cox",
+        "Paul Daisey",
+        "Ron Lake",
+        "Clemens Portele",
+        "Arliss Whiteside"
+      ],
+      "date": "2004-02-07",
+      "id": "GML31"
+    },
+    "GML33": {
+      "title": "OGC® Geography Markup Language (GML) — Extended schemas and encoding rules, v3.3",
+      "href": "https://portal.ogc.org/files/?artifact_id=46568",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Clemens Portele"
+      ],
+      "date": "2012-02-07",
+      "id": "GML33"
+    },
+    "GMLJPEG2000": {
+      "title": "OGC® GML in JPEG 2000 (GMLJP2) Encoding Standard Part 1: Core v.2.1",
+      "href": "http://docs.opengeospatial.org/is/08-085r8/08-085r8.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Lucio Colaiacomo",
+        "Joan Masó",
+        "Emmanuel Devys",
+        "Eric Hirschorn"
+      ],
+      "date": "2018-08-27",
+      "id": "GMLJPEG2000"
+    },
+    "GMLSF": {
+      "title": "Geography Markup Language (GML) simple features profile (with Corrigendum) (2.0)",
+      "href": "https://portal.ogc.org/files/?artifact_id=42729",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Linda van den Brink",
+        "Clemens Portele",
+        "Panagiotis (Peter) A. Vretanos"
+      ],
+      "date": "2012-04-05",
+      "id": "GMLSF"
+    },
+    "HDF5": {
+      "title": "OGC Hierarchical Data Format Version 5 (HDF5®) Core Standard",
+      "href": "http://docs.opengeospatial.org/is/18-043r3/18-043r3.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Aleksandar Jelenak",
+        "Ted Habermann",
+        "Gerd Heber"
+      ],
+      "date": "2019-03-27",
+      "id": "HDF5"
+    },
+    "HDFEOS": {
+      "title": "HDF-EOS5 Data Model, File Format and Library (v1.1)",
+      "href": "https://www.earthdata.nasa.gov/sites/default/files/imported/ESDS-RFC-008-v1.1.pdf",
+      "status": "Recommended",
+      "publisher": "NASA",
+      "editors": [
+        "Larry Klein",
+        "Abe Taaheri"
+      ],
+      "date": "2016-05-01",
+      "id": "HDFEOS"
+    },
+    "HRCRS": {
+      "title": "Handreiking Gebruik coördinaatreferentiesystemen bij uitwisseling en visualisatie van geo-informatie",
+      "href": "https://docs.geostandaarden.nl/crs/crs/",
+      "status": "Definitief",
+      "publisher": "Geonovum",
+      "editors": [
+        "Friso Penninga",
+        "Lennard Huisman"
+      ],
+      "date": "2022-03-14",
+      "id": "HRCRS"
+    },
+    "HRLFG": {
+      "title": "Geometrie in uitwisselingsformaten",
+      "href": "https://docs.geostandaarden.nl/g4w/geox/#inleiding",
+      "status": "Definitief",
+      "publisher": "Geonovum",
+      "editors": [
+        "Linda van den Brink",
+        "Gabriella Wiersma"
+      ],
+      "date": "2022-02-04",
+      "id": "HRLFG"
+    },
+    "HRTOEG": {
+      "title": "Handreiking digitaal toegankelijk locatiedata",
+      "href": "https://docs.geostandaarden.nl/visu/toeg/",
+      "status": "Vastgesteld",
+      "publisher": "Geonovum",
+      "editors": [
+        "Edward Mac Gillavry",
+        "Sjors Slaats",
+        "Theo OVerduin",
+        "Thijs Brentjens",
+        "Victor Zuydweg"
+      ],
+      "date": "2021-08-02",
+      "id": "HRTOEG"
+    },
+    "HRWC": {
+      "title": "Handreiking webcartografie",
+      "href": "https://www.geonovum.nl/uploads/standards/downloads/handreiking%20webcartografie%201.0.1_0.pdf",
+      "status": "Definitief",
+      "publisher": "Geonovum",
+      "date": "2010-11-18",
+      "id": "HRWC"
+    },
+    "I3S": {
+      "title": "OGC Indexed 3d Scene Layer (I3S) and Scene Layer Package (*.slpk) Format Community Standard Version 1.2",
+      "href": "http://docs.opengeospatial.org/cs/17-014r8/17-014r8.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Carl Reed",
+        "Tamrat Belayneh"
+      ],
+      "date": "2021-05-11",
+      "id": "I3S"
+    },
+    "IMMetingen": {
+      "title": "Informatiemodel Metingen",
+      "href": "https://www.sikb.nl/datastandaarden/richtlijnen/sikb0101",
+      "status": "Vastgesteld",
+      "publisher": "SIKB en IHW",
+      "id": "IMMetingen"
+    },
+    "INSGPGeopackage": {
+      "title": "GeoPackage encoding of INSPIRE datasets. INSPIRE good practise",
+      "href": "https://inspire.ec.europa.eu/good-practice/geopackage-encoding-inspire-datasets",
+      "status": "Candidate",
+      "publisher": "INSPIRE",
+      "id": "INSGPGeopackage"
+    },
+    "INSGPOAPIF": {
+      "title": "OGC API - Features as an INSPIRE download service",
+      "href": "https://inspire.ec.europa.eu/good-practice/ogc-api-%E2%80%93-features-inspire-download-service",
+      "status": "Endorsed Good Practice",
+      "publisher": "IOC TF",
+      "id": "INSGPOAPIF"
+    },
+    "INSGPSTA": {
+      "title": "OGC SensorThings API as an INSPIRE download service",
+      "href": "https://inspire.ec.europa.eu/good-practice/ogc-sensorthings-api-inspire-download-service",
+      "status": "Endorsed good practice",
+      "publisher": "INSPIRE Maintenance and Implementation Group (MIG)",
+      "id": "INSGPSTA"
+    },
+    "inspire-19115-19119": {
+      "title": "INSPIRE Metadata Implementing Rules: Technical Guidelines based on EN ISO 19115 and EN ISO 19119",
+      "href": "http://inspire.ec.europa.eu/documents/Metadata/INSPIRE_MD_IR_and_ISO_v1_2_20100616.pdf",
+      "authors": [
+        "Drafting Team Metadata and European Commission Joint Research Centre"
+      ],
+      "publisher": "European Commission Joint Research Centre",
+      "date": "2007-10-26",
+      "id": "inspire-19115-19119"
+    },
+    "inspire-cirmd": {
+      "title": "Corrigendum to INSPIRE Metadata Regulation",
+      "href": "https://eur-lex.europa.eu/legal-content/NL/TXT/PDF/?uri=CELEX:32008R1205R(02)&from=EN",
+      "authors": [
+        "Drafting Team Metadata and European Commission Joint Research Centre"
+      ],
+      "publisher": "European Commission Joint Research Centre",
+      "date": "2010-01-15",
+      "id": "inspire-cirmd"
+    },
+    "inspire-crs": {
+      "title": "INSPIRE Data Specification on Coordinate Reference Systems - Technical Guidelines",
+      "href": "https://inspire.ec.europa.eu/id/document/tg/rs",
+      "status": "Published",
+      "publisher": "INSPIRE Thematic Working Group Coordinate Reference Systems & Geographical Grid Systems",
+      "date": "2014-04-16",
+      "id": "inspire-crs"
+    },
+    "inspire-gcm": {
+      "title": "Generic Conceptual Model of the INSPIRE data specifications",
+      "href": "https://inspire.ec.europa.eu/documents/inspire-generic-conceptual-model",
+      "status": "Published",
+      "publisher": "INSPIRE Drafting Team Data Specifications",
+      "date": "2014-04-07",
+      "id": "inspire-gcm"
+    },
+    "inspire-gen": {
+      "title": "Guidelines for the encoding of spatial data",
+      "href": "https://inspire.ec.europa.eu/documents/guidelines-encoding-spatial-data",
+      "status": "Published",
+      "publisher": "INSPIRE Drafting Team Data Specifications",
+      "date": "2014-04-08",
+      "id": "inspire-gen"
+    },
+    "inspire-ggs": {
+      "title": "Guidelines INSPIRE Data Specification on Geographical Grid Systems - Technical Guidelines",
+      "href": "https://inspire.ec.europa.eu/id/document/tg/gg",
+      "status": "Published",
+      "publisher": "INSPIRE Thematic Working Group Coordinate Reference Systems & Geographical Grid Systems",
+      "date": "2014-04-16",
+      "id": "inspire-ggs"
+    },
+    "inspire-irmd": {
+      "title": "Implementing Rules for Metadata",
+      "href": "http://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32008R1205",
+      "authors": [
+        "Drafting Team Metadata and European Commission Joint Research Centre"
+      ],
+      "publisher": "European Commission Joint Research Centre",
+      "date": "2008-12-03",
+      "id": "inspire-irmd"
+    },
+    "inspire-mds": {
+      "title": "Methodology for the development of data specifications: baseline version (D 2.6, Version 3.0)",
+      "href": "https://inspire.ec.europa.eu/documents/methodology-development-data-specifications-baseline-version-d-26-version-30",
+      "status": "Published",
+      "publisher": "INSPIRE Drafting Team Data Specifications",
+      "date": "2008-04-06",
+      "id": "inspire-mds"
+    },
+    "inspire-TG-metadata": {
+      "title": "Technical Guidance for the implementation of INSPIRE dataset and service metadata based on ISO/TS 19139:2007",
+      "href": "https://github.com/INSPIRE-MIF/technical-guidelines/blob/2022.2/metadata/metadata-iso19139/metadata-iso19139.adoc",
+      "status": [
+        "Tehnical Guidance"
+      ],
+      "authors": [
+        "Temporary MIWP 2021-2024 sub-group 2.3.1"
+      ],
+      "publisher": "INSPIRE Maintenance and Implementation Group (MIG)",
+      "date": "2022-08-01",
+      "id": "inspire-TG-metadata"
+    },
+    "INSTGDiS": {
+      "title": "Technical Guidance for the implementation of Inspire Discovery Service, version 3.1",
+      "href": "https://inspire.ec.europa.eu/documents/technical-guidance-implementation-inspire-discovery-services-0",
+      "status": "Approved",
+      "publisher": "IOC TF",
+      "date": "2011-11-07",
+      "id": "INSTGDiS"
+    },
+    "INSTGDS": {
+      "title": "Technical Guidance for the implementation of Inspire Download Services",
+      "href": "https://inspire.ec.europa.eu/documents/technical-guidance-implementation-inspire-download-services",
+      "status": "Approved",
+      "publisher": "IOC TF",
+      "date": "2013-08-09",
+      "id": "INSTGDS"
+    },
+    "INSTGDSSOS": {
+      "title": "Technical Guidance for implementing download services using the OGC Sensor Observation Service and ISO 19143 Filter Encoding, version 1.0",
+      "href": "https://inspire.ec.europa.eu/id/document/tg/download-sos",
+      "status": "Approved",
+      "publisher": "INSPIRE Maintenance and Implementation Group (MIG)",
+      "date": "2016-12-16",
+      "id": "INSTGDSSOS"
+    },
+    "INSTGDSWCS": {
+      "title": "Technical Guidance for the implementation of Inspire Download Services using Web Coverage Services (WCS), version 1.0",
+      "href": "https://inspire.ec.europa.eu/id/document/tg/download-wcs",
+      "status": "Approved",
+      "publisher": "INSPIRE Maintenance and Implementation Group (MIG)",
+      "date": "2016-12-16",
+      "id": "INSTGDSWCS"
+    },
+    "INSTGVS": {
+      "title": "Technical Guidance for the implementation of Inspire View Service",
+      "href": "https://inspire.ec.europa.eu/documents/technical-guidance-implementation-inspire-view-services-1",
+      "status": "Definitief",
+      "publisher": "IOC TF",
+      "date": "2022-08-01",
+      "id": "INSTGVS"
+    },
+    "ISO15836": {
+      "title": "ISO 15836: 2004, Information and documentation - The Dublin Core metadata element set",
+      "href": "https://www.iso.org/standard/37629.htm",
+      "publisher": "International Organization for Standardization",
+      "date": "2004",
+      "id": "ISO15836"
+    },
+    "ISO19101": {
+      "title": "ISO 19101-1:2014 Geographic information — Reference model — Part 1: Fundamentals",
+      "href": "https://www.iso.org/standard/59164.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2014-11-01",
+      "id": "ISO19101"
+    },
+    "ISO19103": {
+      "title": "ISO 19103:2015 Geographic information — Conceptual schema language",
+      "href": "https://www.iso.org/standard/56734.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2015-12-01",
+      "id": "ISO19103"
+    },
+    "ISO19107": {
+      "title": "ISO 19107:2019 Geographic information — Spatial schema",
+      "href": "https://www.iso.org/standard/66175.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2019-12-01",
+      "id": "ISO19107"
+    },
+    "ISO19108": {
+      "title": "ISO 19108:2002 Geographic information — Temporal schema",
+      "href": "https://www.iso.org/standard/26013.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2012-12-08",
+      "id": "ISO19108"
+    },
+    "ISO19109": {
+      "title": "ISO 19109:2015 Geographic information — Rules for application schema",
+      "href": "https://www.iso.org/standard/59193.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2015-12-01",
+      "id": "ISO19109"
+    },
+    "ISO19110": {
+      "title": "ISO 19110:2016 Geographic information — Methodology for feature cataloguing",
+      "href": "https://www.iso.org/standard/57303.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2016-12-01",
+      "id": "ISO19110"
+    },
+    "ISO19111": {
+      "title": "ISO 19111:2019 Geographic information — Referencing by coordinates",
+      "href": "https://www.iso.org/standard/74039.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2019-01-01",
+      "id": "ISO19111"
+    },
+    "ISO19115-2003": {
+      "title": "ISO 19115:2003  Geographic information -- Metadata",
+      "href": "https://www.iso.org/standard/26020.html",
+      "status": [
+        "Adopted specification"
+      ],
+      "publisher": "International Organization for Standardization",
+      "date": "2003-05-01",
+      "id": "ISO19115-2003"
+    },
+    "ISO19115-2006": {
+      "title": "ISO 19115:2003/Cor 1:2006 Geographic information — Metadata — Technical Corrigendum 1",
+      "href": "https://www.iso.org/standard/26020.html",
+      "status": [
+        "Adopted specification"
+      ],
+      "publisher": "International Organization for Standardization",
+      "date": "2006-06-01",
+      "id": "ISO19115-2006"
+    },
+    "ISO19115-2009": {
+      "title": "ISO 19115-2:2009 Geographic information — Metadata — Part 2: Extensions for imagery and gridded data",
+      "href": "https://www.iso.org/standard/39229.html",
+      "publisher": "International Organization for Standardization",
+      "date": "2009-02-01",
+      "id": "ISO19115-2009"
+    },
+    "ISO19115-2014": {
+      "title": "ISO 19115-1:2014 Geographic information — Metadata — Part 1: Fundamentals",
+      "href": "https://www.iso.org/standard/53798.html",
+      "publisher": "International Organization for Standardization",
+      "date": "2014-04-01",
+      "id": "ISO19115-2014"
+    },
+    "ISO19117": {
+      "title": "ISO 19117:2012 Geographic Information - Portrayal",
+      "href": "https://www.iso.org/standard/46226.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2012-12-01",
+      "id": "ISO19117"
+    },
+    "ISO19118": {
+      "title": "ISO 19118:2011 Geographic information — Encoding",
+      "href": "https://www.iso.org/standard/44212.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2011-10-01",
+      "id": "ISO19118"
+    },
+    "ISO19119": {
+      "title": "Geographic information - Services",
+      "href": "https://www.iso.org/standard/39890.html",
+      "publisher": "International Organization for Standardization",
+      "date": "2005-02-01",
+      "id": "ISO19119"
+    },
+    "ISO19119-2005": {
+      "title": "ISO 19119:2005 Geographic information — Services",
+      "href": "https://www.iso.org/standard/39890.html",
+      "publisher": "International Organization for Standardization",
+      "date": "2005-02-01",
+      "id": "ISO19119-2005"
+    },
+    "ISO19119-2008": {
+      "title": "ISO 19119:2005/Amd 1:2008 Geographic information — Services — Amendment 1: Extensions of the service metadata model",
+      "href": "https://www.iso.org/standard/44268.html",
+      "publisher": "International Organization for Standardization",
+      "date": "2008-05-01",
+      "id": "ISO19119-2008"
+    },
+    "ISO19126-2009": {
+      "title": "ISO 19126:2009 Geographic information - Feature concept dictionaries and registers",
+      "href": "https://www.iso.org/standard/44875.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2009-11-01",
+      "id": "ISO19126-2009"
+    },
+    "ISO19131": {
+      "title": "ISO 19131:2022 Geographic information — Data product specifications",
+      "href": "https://www.iso.org/standard/85092.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2022-11-01",
+      "id": "ISO19131"
+    },
+    "ISO19136": {
+      "title": "ISO 19136-1:2020 Geographic information — Geography Markup Language (GML) — Part 1: Fundamentals",
+      "href": "https://www.iso.org/standard/75676.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2020-01-01",
+      "id": "ISO19136"
+    },
+    "ISO19139": {
+      "title": "ISO/TS 19139:2007 Geographic information - Metadata - XML schema implementation",
+      "href": "https://www.iso.org/standard/32557.html",
+      "status": [
+        "Adopted specification"
+      ],
+      "publisher": "International Organization for Standardization",
+      "date": "2007-04-01",
+      "id": "ISO19139"
+    },
+    "ISO6709": {
+      "title": "ISO 6709:2022 Standard representation of geographic point location by coordinates",
+      "href": "https://www.iso.org/standard/75147.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2022-09-01",
+      "id": "ISO6709"
+    },
+    "ISOJPEG2000": {
+      "title": "ISO/IEC 15444-1:2019 Information technology — JPEG 2000 image coding system — Part 1: Core coding system",
+      "href": "https://www.iso.org/standard/78321.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2019-10-01",
+      "id": "ISOJPEG2000"
+    },
+    "ISOts19127": {
+      "title": "ISO/TS 19127 Geographic Information - Geodetic codes and parameters",
+      "href": "https://www.iso.org/standard/41784.html",
+      "status": "Published",
+      "publisher": "ISO",
+      "date": "2005-06-01",
+      "id": "ISOts19127"
+    },
+    "JSON-FG": {
+      "title": "OGC Features and Geometries JSON - Part 1: Core",
+      "href": "https://docs.ogc.org/DRAFTS/21-045.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Clemens Portele",
+        "Panagiotis (Peter) A. Vretanos"
+      ],
+      "id": "JSON-FG"
+    },
+    "MBS": {
+      "title": "Mapbox GL JS Style Specification",
+      "href": "https://docs.mapbox.com/mapbox-gl-js/style-spec/",
+      "status": "Unofficial",
+      "publisher": "Mapbox",
+      "id": "MBS"
+    },
+    "MIM": {
+      "title": "MIM - Metamodel Informatie Modellering",
+      "href": "https://docs.geostandaarden.nl/mim/mim/",
+      "status": "Vastgesteld",
+      "publisher": "Geonovum",
+      "editors": [
+        "Dick Krijtenburg",
+        "Paul Janssen",
+        "Lennart van Bergen"
+      ],
+      "authors": [
+        "Lennart van Bergen",
+        "Thies Mesdag",
+        "Marco Brattinga",
+        "Paul Janssen",
+        "Pano Maria",
+        "Johan Boer"
+      ],
+      "date": "2022-02-17",
+      "id": "MIM"
+    },
+    "NEN3610": {
+      "title": "NEN 3610:2022 nl - Basismodel geo-informatie - Termen, definities, relaties en algemene regels voor de uitwisseling van informatie over aan de aarde gerelateerde ruimtelijke objecten",
+      "href": "https://www.nen.nl/nen-3610-2022-nl-296137",
+      "status": "Definitief",
+      "publisher": "NEN",
+      "date": "2022-05-31",
+      "id": "NEN3610"
+    },
+    "NETCDF": {
+      "title": "OGC Network Common Data Form (NetCDF) Core Encoding Standard version 1.0",
+      "href": "https://portal.ogc.org/files/?artifact_id=43732",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Ben Domenico"
+      ],
+      "date": "2011-04-05",
+      "id": "NETCDF"
+    },
+    "NLAPIS": {
+      "title": "API Strategie Algemeen (Nederlandse API Strategie I)",
+      "href": "https://docs.geostandaarden.nl/api/API-Strategie/",
+      "status": "Vastgesteld",
+      "publisher": "Geonovum",
+      "date": "2022-03-09",
+      "id": "NLAPIS"
+    },
+    "NLDP": {
+      "title": "NEN 3610 - Linked Data",
+      "href": "https://docs.geostandaarden.nl/nen3610/nldp/",
+      "status": "Vastgesteld",
+      "publisher": "Geonovum",
+      "editors": [
+        "Paul Janssen"
+      ],
+      "authors": [
+        "Linda van den Brink",
+        "Marco Brattinga",
+        "Marinus Vonhof",
+        "Niels Hoffmann",
+        "Pano Maria",
+        "Hans Schevers",
+        "Ronald van Lanen",
+        "Joep van Genuchten"
+      ],
+      "date": "2020-03-23",
+      "id": "NLDP"
+    },
+    "NLISO19115": {
+      "title": "Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0",
+      "href": "https://docs.geostandaarden.nl/md/mdprofiel-iso19115/",
+      "status": "Vastgestelde versie",
+      "publisher": "Geonovum",
+      "date": "2020-06-30",
+      "id": "NLISO19115"
+    },
+    "NLISO19119": {
+      "title": "Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0",
+      "href": "https://docs.geostandaarden.nl/md/mdprofiel-iso19119/",
+      "status": "Vastgestelde versie",
+      "publisher": "Geonovum",
+      "date": "2020-06-30",
+      "id": "NLISO19119"
+    },
+    "NL-SBB-20241010": {
+      "title": "NL-SBB - Standaard voor het beschrijven van begrippen",
+      "href": "https://docs.geostandaarden.nl/nl-sbb/def-st-nl-sbb-20241010/",
+      "status": "Vastgestelde versie",
+      "publisher": "Geonovum",
+      "date": "2024-10-10",
+      "id": "NL-SBB-20241010"
+    },
+    "NLWFS": {
+      "title": "Nederlands profiel op ISO 19142 Geographic information — Web Feature Service, Versie 1.1",
+      "href": "https://www.geonovum.nl/geo-standaarden/services/nederlands-wfs-profiel-11-op-iso-19142-voor-web-feature-services-20",
+      "status": "Definitief",
+      "publisher": "Geonovum",
+      "date": "2015-04-24",
+      "id": "NLWFS"
+    },
+    "NLWMS": {
+      "title": "Nederlands profiel op ISO 19128 Geographic information — Web Map Server Interface",
+      "href": "https://www.geonovum.nl/uploads/documents/nederlands_profiel_op_iso_19128_wms_1.3_-_versie_1.0.pdf",
+      "status": "Vastgesteld",
+      "publisher": "Geonovum",
+      "date": "2015-04-24",
+      "id": "NLWMS"
+    },
+    "OaMt1": {
+      "title": "OGC Timeseries Profile of Observations and Measurements v1.0",
+      "href": "http://docs.opengeospatial.org/is/15-043r3/15-043r3.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "James Tomkins",
+        "Dominic Lowe"
+      ],
+      "id": "OaMt1"
+    },
+    "OaMx2": {
+      "title": "Observations and Measurements - XML Implementation v2.0",
+      "href": "https://portal.ogc.org/files/?artifact_id=41510",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Simon Cox"
+      ],
+      "id": "OaMx2"
+    },
+    "OAPIC": {
+      "title": "OGC 19-087: OGC API - Coverages - Part 1: Core, version 0.0.6",
+      "href": "http://docs.ogc.org/DRAFTS/19-087.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Charles Heazel",
+        "Jerome St-Louis"
+      ],
+      "id": "OAPIC"
+    },
+    "OAPIEDR": {
+      "title": "OGC 19-086r5: OGC API - Environmental Data Retrieval Standard, Version 1.0.1",
+      "href": "https://docs.ogc.org/is/19-086r5/19-086r5.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Mark Burgoyne",
+        "David Blodgett",
+        "Charles Heazel",
+        "Chris Little"
+      ],
+      "date": "2022-08-05",
+      "id": "OAPIEDR"
+    },
+    "OAPIF1": {
+      "title": "OGC 17-069r4: OGC API - Features - Part 1: Core corrigendum, Version 1.0.1",
+      "href": "https://docs.opengeospatial.org/is/17-069r4/17-069r4.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Panagiotis (Peter) A. Vretanos",
+        "Clemens Portele",
+        "Charles Heazel"
+      ],
+      "date": "2022-05-11",
+      "id": "OAPIF1"
+    },
+    "OAPIF2": {
+      "title": "OGC 18-058: OGC API - Features - Part 2: Coordinate Reference Systems by Reference, Version 1.0",
+      "href": "https://docs.opengeospatial.org/is/18-058r1/18-058r1.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Panagiotis (Peter) A. Vretanos",
+        "Clemens Portele"
+      ],
+      "date": "2020-11-02",
+      "id": "OAPIF2"
+    },
+    "OAPIF3": {
+      "title": "OGC 19-079r1: OGC API - Features - Part 3: Filtering, Version 1.0.0-rc1",
+      "href": "http://docs.ogc.org/DRAFTS/19-079r1.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Panagiotis (Peter) A. Vretanos",
+        "Clemens Portele"
+      ],
+      "id": "OAPIF3"
+    },
+    "OAPIF4": {
+      "title": "OGC 20-002: OGC API - Features - Part 4: Create, Replace, Update and Delete, Version 1.0.0 snapshot (editor's draft",
+      "href": "http://docs.ogc.org/DRAFTS/20-002.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Panagiotis (Peter) A. Vretanos",
+        "Clemens Portele"
+      ],
+      "id": "OAPIF4"
+    },
+    "OAPIMAPS": {
+      "title": "OGC 20-058: OGC API - Maps - Part 1: Core, Version 0.1.0",
+      "href": "http://docs.ogc.org/DRAFTS/20-058.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "Joan Masó",
+      "date": "2022-06-06",
+      "id": "OAPIMAPS"
+    },
+    "OAPIRECORDS1": {
+      "title": "OGC 20-224: OGC API - Records - Part 1: Core",
+      "href": "http://docs.ogc.org/DRAFTS/20-004.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Panagiotis (Peter) A. Vretanos",
+        "Tom Kralidis",
+        "Charles Heazel"
+      ],
+      "date": "2020-01-13",
+      "id": "OAPIRECORDS1"
+    },
+    "OAPISTYLES": {
+      "title": "OGC 20-009: OGC API Styles",
+      "href": "http://docs.opengeospatial.org/DRAFTS/20-009.html",
+      "status": "Draft",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "C. Portele",
+      "id": "OAPISTYLES"
+    },
+    "OAPITILES1": {
+      "title": "OGC 20-057: OGC API - Tiles - Part 1: Core",
+      "href": "https://docs.ogc.org/is/20-057/20-057.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Joan Masó",
+        "Jérôme St-Louis"
+      ],
+      "date": "26-08-2022",
+      "id": "OAPITILES1"
+    },
+    "OMS3": {
+      "title": "OGC Abstract Specification Topic 20: Observations, measurements and samples v3.0.0",
+      "href": "https://docs.ogc.org/as/20-082r4/20-082r4.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Katharina Schleidt",
+        "Ilkka Rinne"
+      ],
+      "date": "2023-05-26",
+      "id": "OMS3"
+    },
+    "OREFCO": {
+      "title": "OGC Abstract Specification Topic 2: Referencing by coordinates",
+      "href": "http://docs.opengeospatial.org/as/18-005r4/18-005r4.html",
+      "status": "OGC® Publicly Available Standard",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Roger Lott"
+      ],
+      "date": "2019-02-08",
+      "id": "OREFCO"
+    },
+    "SE11": {
+      "title": "OGC 05-077r4: OpenGIS Symbology Encoding Implementation Specification, version 1.1",
+      "href": "https://portal.ogc.org/files/?artifact_id=16700",
+      "status": "Final version",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "date": "2006-07-21",
+      "id": "SE11"
+    },
+    "SensorML": {
+      "title": "OGC SensorML: Model and XML Encoding Standard v2.1",
+      "href": "http://docs.ogc.org/is/12-000r2/12-000r2.html",
+      "status": "Published",
+      "publisher": "Open Geospatial Consortium",
+      "editors": [
+        "Mike Botts",
+        "Alexandre Robin",
+        "Eric Hirschorn"
+      ],
+      "date": "2020-08-10",
+      "id": "SensorML"
+    },
+    "SLD11": {
+      "title": "OGC 05-078r4: Styled Layer Descriptor profile of the Web Map Service Implementation Specification, Version 1.1",
+      "href": "http://portal.opengeospatial.org/files/?artifact_id=22364",
+      "status": "Final version",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "date": "2007-06-29",
+      "id": "SLD11"
+    },
+    "STAS": {
+      "title": "OGC 18-088: OGC SensorThings API Part 1 - Sensing, Version 1.1",
+      "href": "https://docs.ogc.org/is/18-088/18-088.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Steve Liang",
+        "Tania Khalafbeigi",
+        "Hylke van der Schaaf"
+      ],
+      "date": "2021-08-04",
+      "id": "STAS"
+    },
+    "STAT": {
+      "title": "OGC 17-079r1: OGC SensorThings API Part 1 - Tasking Core, Version 1.0",
+      "href": "http://docs.opengeospatial.org/is/17-079r1/17-079r1.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": [
+        "Steve Liang",
+        "Tania Khalafbeigi"
+      ],
+      "date": "2019-01-08",
+      "id": "STAT"
+    },
+    "WCS21": {
+      "title": "OGC 17-089r1: OGC Web Coverage Service (WCS) 2.1 Interface Standard - Core",
+      "href": "http://docs.opengeospatial.org/is/17-089r1/17-089r1.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "date": "2018-08-16",
+      "id": "WCS21"
+    },
+    "WFS11": {
+      "title": "Web Feature Service Implementation Specification with Corrigendum, Version 1.1.3",
+      "href": "http://docs.opengeospatial.org/is/04-094r1/04-094r1.html",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "Panagiotis A. Vretanos",
+      "date": "2016-10-26",
+      "id": "WFS11"
+    },
+    "WMC11": {
+      "title": "OpenGIS 05-005: Web Map Context Documents Implementation Specification, version 1.1",
+      "href": "https://portal.ogc.org/files/?artifact_id=8618",
+      "status": "Adopted specification",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "J. Sonnet",
+      "date": "2005-01-19",
+      "id": "WMC11"
+    },
+    "WMCC11": {
+      "title": "OpenGIS 08-050: Corrigendum for OpenGIS Implementation Standard Web Map Context Documents - Corrigendum 1",
+      "href": "https://portal.ogc.org/files/?artifact_id=27286",
+      "status": "Approved",
+      "publisher": "Open Geospatial Consortium (OGC)",
+      "editors": "T. Kralidis",
+      "date": "2008-03-14",
+      "id": "WMCC11"
+    }
+  },
   "title": "Handreiking implementatie High Value Datasets (HVD)",
   "specStatus": "ld",
   "specType": "HR",
@@ -188,22 +1406,76 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
   ],
   "github": "https://github.com/Geonovum/hvd"
 }</script>
-<link rel="stylesheet" href="https://www.w3.org/StyleSheets/TR/2021/base.css"></head>
+<link rel="stylesheet" href="https://tools.geostandaarden.nl/respec/style/base.css"></head>
 
-<body class="informative"><h1 id="title" class="title">Handreiking implementatie High Value Datasets (HVD)</h1>
+<body class="h-entry informative"><div class="head">
+    <a class="logo" href="https://www.geonovum.nl/geo-standaarden"><img alt="Geonovum" height="67" id="Geonovum" src="https://docs.geostandaarden.nl/media/Geonovum.svg" width="132">
+  </a> <h1 id="title" class="title">Handreiking implementatie High Value Datasets (HVD)</h1>
+    
+    <h2>
+      Geonovum Handreiking<br>
+      Levend document
+      <time class="dt-published" datetime="2026-12-16">16 december 2026</time>
+    </h2>
+    <dl>
+      
+      
+      <dt>Laatste werkversie:</dt><dd><a href="https://geonovum.github.io/hvd/">https://geonovum.github.io/hvd/</a></dd>
+      
+      
+      
+      
+      
+      <dt>Redacteur:</dt>
+      <dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Ine de Visser</span> (<a class="p-org org h-org" href="https://www.Geonovum.nl/">Geonovum</a>)
+  </dd>
+      
+      <dt>Auteurs:</dt><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Wideke Boersma</span> (<a class="p-org org h-org" href="https://www.geonovum.nl">Geonovum</a>)
+  </dd><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Annita Vijverberg</span> (<a class="p-org org h-org" href="https://www.Geonovum.nl/">Geonovum</a>)
+  </dd><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Ine de Visser</span> (<a class="p-org org h-org" href="https://www.Geonovum.nl/">Geonovum</a>)
+  </dd><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Yvette van Turnhout-Ellenkamp</span> (<a class="p-org org h-org" href="https://www.Geonovum.nl/">Geonovum</a>)
+  </dd><dd class="editor p-author h-card vcard">
+    <span class="p-name fn">Coco Musaningabe</span> (<a class="p-org org h-org" href="https://www.Geonovum.nl/">Geonovum</a>)
+  </dd>
+      <dt>Doe mee:</dt><dd>
+    <a href="https://github.com/Geonovum/hvd/">GitHub Geonovum/hvd</a>
+  </dd><dd>
+    <a href="https://github.com/Geonovum/hvd/issues/">Alle issues</a>
+  </dd><dd>
+    <a href="https://github.com/Geonovum/hvd/issues/new/choose">Dien een melding in</a>
+  </dd><dd>
+    <a href="https://github.com/Geonovum/hvd/commits/">Revisiehistorie</a>
+  </dd><dd>
+    <a href="https://github.com/Geonovum/hvd/pulls/">Pull requests</a>
+  </dd>
+    </dl>
+    
+    
+    
+    <p class="copyright">
+            Dit document valt onder de volgende licentie: 
+            <a rel="license" href="https://creativecommons.org/licenses/by/4.0/legalcode" class="subfoot"><img class="license" src="https://docs.geostandaarden.nl/media/cc-by.svg" alt="Logo Creative Commons Attribution 4.0 International Public License"><br> Creative Commons Attribution 4.0 International Public License</a>
+          </p>
+    <hr title="Separator for header">
+  </div>
 <section id="abstract" class="introductory"><h2>Samenvatting</h2><p>Deze handreiking High Value Datasets (HVD) is een handreiking met informatie om te voldoen aan de (technische) HVD-verplichtingen. Deze HVD-handreiking is bedoeld voor de HVD-dataproviders, die datasets voor HVD ontsluiten.</p>
 </section>
-  <section id="sotd"></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#06C37D5F"><bdi class="secno">1. </bdi>Introductie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#10AF0A77"><bdi class="secno">1.1 </bdi>Doelgroep</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#4814E9DB"><bdi class="secno">1.1.1 </bdi>Uitvoerders</a></li><li class="tocline"><a class="tocxref" href="#21BEA824"><bdi class="secno">1.1.2 </bdi>Beleidsmakers</a></li></ol></li><li class="tocline"><a class="tocxref" href="#6E27898C"><bdi class="secno">1.2 </bdi>Processtappen</a></li><li class="tocline"><a class="tocxref" href="#55C1B036"><bdi class="secno">1.3 </bdi>Deadlines</a></li><li class="tocline"><a class="tocxref" href="#6A547147"><bdi class="secno">1.4 </bdi>Bronnen</a></li><li class="tocline"><a class="tocxref" href="#375880A5"><bdi class="secno">1.5 </bdi>Over deze handreiking</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3567F8EA"><bdi class="secno">1.5.1 </bdi>HVD is nog steeds in beweging</a></li><li class="tocline"><a class="tocxref" href="#2BBF3ADD"><bdi class="secno">1.5.2 </bdi>HVD Helpdesk</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#7F3DC99C"><bdi class="secno">2. </bdi>Nederlandse HVD data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3280DEA1"><bdi class="secno">2.1 </bdi>Nederlandse ambitie HVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3F2D5E2B"><bdi class="secno">2.1.1 </bdi>Data met een API en/of bulkdownload</a></li><li class="tocline"><a class="tocxref" href="#07542A6B"><bdi class="secno">2.1.2 </bdi>Data die nog geen API of bulkdownload (atom) heeft</a></li><li class="tocline"><a class="tocxref" href="#000BEA28"><bdi class="secno">2.1.3 </bdi>Milieurichtlijnen </a></li><li class="tocline"><a class="tocxref" href="#1C790CF7"><bdi class="secno">2.1.4 </bdi>Overige data onder INSPIRE thema’s</a></li><li class="tocline"><a class="tocxref" href="#313A749C"><bdi class="secno">2.1.5 </bdi>Historie en meerdere schaalniveaus</a></li><li class="tocline"><a class="tocxref" href="#720A4DBC"><bdi class="secno">2.1.6 </bdi>Optimalisatie</a></li></ol></li><li class="tocline"><a class="tocxref" href="#35938FAC"><bdi class="secno">2.2 </bdi>Aanmerken</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#62E0F336"><bdi class="secno">2.2.1 </bdi>Aanmerkingsregister</a></li><li class="tocline"><a class="tocxref" href="#3045D0CB"><bdi class="secno">2.2.2 </bdi>Wijziging van de aanmerking</a></li></ol></li><li class="tocline"><a class="tocxref" href="#32E2A2CE"><bdi class="secno">2.3 </bdi>Organisatie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#4D2A049F"><bdi class="secno">2.3.1 </bdi>Afstemmen binnen Nederland</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#658AA99F"><bdi class="secno">3. </bdi>Toelichting uitvoeringsverordening</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#6B73DD84"><bdi class="secno">3.1 </bdi>Hoe de uitvoeringsverordening te lezen</a></li><li class="tocline"><a class="tocxref" href="#5A325F91"><bdi class="secno">3.2 </bdi>Verbinding met andere Europese richtlijnen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#1547CDD1"><bdi class="secno">3.2.1 </bdi>INSPIRE richtlijn</a></li><li class="tocline"><a class="tocxref" href="#1BC3F1EC"><bdi class="secno">3.2.2 </bdi>Verordening inzake Gemeenschappelijk Landbouwbeleid (GLB)</a></li><li class="tocline"><a class="tocxref" href="#2406B737"><bdi class="secno">3.2.3 </bdi>Europese richtlijn milieu-informatie</a></li><li class="tocline"><a class="tocxref" href="#1A27368A"><bdi class="secno">3.2.4 </bdi>Data ontstaan door monitoring- en rapportageverplichtingen</a></li><li class="tocline"><a class="tocxref" href="#7AFE4A28"><bdi class="secno">3.2.5 </bdi>Richtlijnen bedrijfsdocumenten en -rekeningen</a></li><li class="tocline"><a class="tocxref" href="#247BFB0E"><bdi class="secno">3.2.6 </bdi>Richtlijn betreffende binnenwateren</a></li></ol></li><li class="tocline"><a class="tocxref" href="#4CFA719E"><bdi class="secno">3.3 </bdi>Historische data</a></li><li class="tocline"><a class="tocxref" href="#3357033D"><bdi class="secno">3.4 </bdi>Schaalniveau/resolutie</a></li><li class="tocline"><a class="tocxref" href="#5D2970DF"><bdi class="secno">3.5 </bdi>Persoonsgegevens</a></li></ol></li><li class="tocline"><a class="tocxref" href="#207C051B"><bdi class="secno">4. </bdi>Algemene vereisten HVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#37B269C7"><bdi class="secno">4.1 </bdi>Data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#120E3368"><bdi class="secno">4.1.1 </bdi>Formaat</a></li><li class="tocline"><a class="tocxref" href="#0A0CAE2E"><bdi class="secno">4.1.2 </bdi>Licenties</a></li></ol></li><li class="tocline"><a class="tocxref" href="#650CD6EF"><bdi class="secno">4.2 </bdi>Metadata</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#2E19E63B"><bdi class="secno">4.2.1 </bdi>Metadata standaarden</a></li><li class="tocline"><a class="tocxref" href="#65FBDE9D"><bdi class="secno">4.2.2 </bdi>HVD metadata publiceren</a></li><li class="tocline"><a class="tocxref" href="#6E5518C4"><bdi class="secno">4.2.3 </bdi>DCAT-AP-NL</a></li><li class="tocline"><a class="tocxref" href="#409368F9"><bdi class="secno">4.2.4 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19115 (INSPIRE)</a></li><li class="tocline"><a class="tocxref" href="#409368F9a"><bdi class="secno">4.2.5 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19119 (INSPIRE)</a></li></ol></li><li class="tocline"><a class="tocxref" href="#37E1B35B"><bdi class="secno">4.3 </bdi>Beschikbaar stellen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#289E9E05"><bdi class="secno">4.3.1 </bdi>API</a></li><li class="tocline"><a class="tocxref" href="#420E7103"><bdi class="secno">4.3.2 </bdi>Bulkdownload</a></li><li class="tocline"><a class="tocxref" href="#41325C33"><bdi class="secno">4.3.3 </bdi>Overige documentatie</a></li><li class="tocline"><a class="tocxref" href="#14E940CF"><bdi class="secno">4.3.4 </bdi>Contactpunt</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#7BE46384"><bdi class="secno">5. </bdi>Vereisten thema Geospatiale data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#1128D4E8"><bdi class="secno">5.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#3C8F1C2E"><bdi class="secno">5.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#3EEAEDCB"><bdi class="secno">5.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#5C0050A5"><bdi class="secno">6. </bdi>Vereisten thema Aardobservatie en milieu</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#382BA63C"><bdi class="secno">6.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#3022960A"><bdi class="secno">6.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#6C6CD0B6"><bdi class="secno">6.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#5B36A649"><bdi class="secno">7. </bdi>Vereisten thema Meteorologische data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#35D6B842"><bdi class="secno">7.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#156F18BD"><bdi class="secno">7.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#046BBC26"><bdi class="secno">7.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#457E4791"><bdi class="secno">8. </bdi>Vereisten thema Statistiek</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#15102A3E"><bdi class="secno">8.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#283153A2"><bdi class="secno">8.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#07622FCB"><bdi class="secno">8.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#338F707A"><bdi class="secno">9. </bdi>Vereisten thema Bedrijven en eigendom van bedrijven</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#09E5F961"><bdi class="secno">9.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#569CAE7E"><bdi class="secno">9.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#53DEF0B6"><bdi class="secno">9.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#3855C198"><bdi class="secno">10. </bdi>Vereisten thema Mobiliteit</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#2AC56743"><bdi class="secno">10.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#72173374"><bdi class="secno">10.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#7F1DD93B"><bdi class="secno">10.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#04CFC1BA"><bdi class="secno">11. </bdi>Rapportage</a></li><li class="tocline"><a class="tocxref" href="#2831FFFB"><bdi class="secno">12. </bdi>Checklist</a></li><li class="tocline"><a class="tocxref" href="#757F4DEB"><bdi class="secno">13. </bdi>Bijlage</a></li></ol></nav>
+  <section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een levend document dat regelmatig gewijzigd wordt.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#06C37D5F"><bdi class="secno">1. </bdi>Introductie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#10AF0A77"><bdi class="secno">1.1 </bdi>Doelgroep</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#4814E9DB"><bdi class="secno">1.1.1 </bdi>Uitvoerders</a></li><li class="tocline"><a class="tocxref" href="#21BEA824"><bdi class="secno">1.1.2 </bdi>Beleidsmakers</a></li></ol></li><li class="tocline"><a class="tocxref" href="#6E27898C"><bdi class="secno">1.2 </bdi>Processtappen</a></li><li class="tocline"><a class="tocxref" href="#55C1B036"><bdi class="secno">1.3 </bdi>Deadlines</a></li><li class="tocline"><a class="tocxref" href="#6A547147"><bdi class="secno">1.4 </bdi>Bronnen</a></li><li class="tocline"><a class="tocxref" href="#375880A5"><bdi class="secno">1.5 </bdi>Over deze handreiking</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3567F8EA"><bdi class="secno">1.5.1 </bdi>HVD is nog steeds in beweging</a></li><li class="tocline"><a class="tocxref" href="#2BBF3ADD"><bdi class="secno">1.5.2 </bdi>HVD Helpdesk</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#7F3DC99C"><bdi class="secno">2. </bdi>Nederlandse HVD data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3280DEA1"><bdi class="secno">2.1 </bdi>Nederlandse ambitie HVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#3F2D5E2B"><bdi class="secno">2.1.1 </bdi>Data met een API en/of bulkdownload</a></li><li class="tocline"><a class="tocxref" href="#07542A6B"><bdi class="secno">2.1.2 </bdi>Data die nog geen API of bulkdownload (atom) heeft</a></li><li class="tocline"><a class="tocxref" href="#000BEA28"><bdi class="secno">2.1.3 </bdi>Milieurichtlijnen </a></li><li class="tocline"><a class="tocxref" href="#1C790CF7"><bdi class="secno">2.1.4 </bdi>Overige data onder INSPIRE thema’s</a></li><li class="tocline"><a class="tocxref" href="#313A749C"><bdi class="secno">2.1.5 </bdi>Historie en meerdere schaalniveaus</a></li><li class="tocline"><a class="tocxref" href="#720A4DBC"><bdi class="secno">2.1.6 </bdi>Optimalisatie</a></li></ol></li><li class="tocline"><a class="tocxref" href="#35938FAC"><bdi class="secno">2.2 </bdi>Aanmerken</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#62E0F336"><bdi class="secno">2.2.1 </bdi>Aanmerkingsregister</a></li><li class="tocline"><a class="tocxref" href="#3045D0CB"><bdi class="secno">2.2.2 </bdi>Wijziging van de aanmerking</a></li></ol></li><li class="tocline"><a class="tocxref" href="#32E2A2CE"><bdi class="secno">2.3 </bdi>Organisatie</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#4D2A049F"><bdi class="secno">2.3.1 </bdi>Afstemmen binnen Nederland</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#658AA99F"><bdi class="secno">3. </bdi>Toelichting uitvoeringsverordening</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#6B73DD84"><bdi class="secno">3.1 </bdi>Hoe de uitvoeringsverordening te lezen</a></li><li class="tocline"><a class="tocxref" href="#5A325F91"><bdi class="secno">3.2 </bdi>Verbinding met andere Europese richtlijnen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#1547CDD1"><bdi class="secno">3.2.1 </bdi>INSPIRE richtlijn</a></li><li class="tocline"><a class="tocxref" href="#1BC3F1EC"><bdi class="secno">3.2.2 </bdi>Verordening inzake Gemeenschappelijk Landbouwbeleid (GLB)</a></li><li class="tocline"><a class="tocxref" href="#2406B737"><bdi class="secno">3.2.3 </bdi>Europese richtlijn milieu-informatie</a></li><li class="tocline"><a class="tocxref" href="#1A27368A"><bdi class="secno">3.2.4 </bdi>Data ontstaan door monitoring- en rapportageverplichtingen</a></li><li class="tocline"><a class="tocxref" href="#7AFE4A28"><bdi class="secno">3.2.5 </bdi>Richtlijnen bedrijfsdocumenten en -rekeningen</a></li><li class="tocline"><a class="tocxref" href="#247BFB0E"><bdi class="secno">3.2.6 </bdi>Richtlijn betreffende binnenwateren</a></li></ol></li><li class="tocline"><a class="tocxref" href="#4CFA719E"><bdi class="secno">3.3 </bdi>Historische data</a></li><li class="tocline"><a class="tocxref" href="#3357033D"><bdi class="secno">3.4 </bdi>Schaalniveau/resolutie</a></li><li class="tocline"><a class="tocxref" href="#5D2970DF"><bdi class="secno">3.5 </bdi>Persoonsgegevens</a></li></ol></li><li class="tocline"><a class="tocxref" href="#207C051B"><bdi class="secno">4. </bdi>Algemene vereisten HVD</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#37B269C7"><bdi class="secno">4.1 </bdi>Data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#120E3368"><bdi class="secno">4.1.1 </bdi>Formaat</a></li><li class="tocline"><a class="tocxref" href="#0A0CAE2E"><bdi class="secno">4.1.2 </bdi>Licenties</a></li></ol></li><li class="tocline"><a class="tocxref" href="#650CD6EF"><bdi class="secno">4.2 </bdi>Metadata</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#2E19E63B"><bdi class="secno">4.2.1 </bdi>Metadata standaarden</a></li><li class="tocline"><a class="tocxref" href="#65FBDE9D"><bdi class="secno">4.2.2 </bdi>HVD metadata publiceren</a></li><li class="tocline"><a class="tocxref" href="#6E5518C4"><bdi class="secno">4.2.3 </bdi>DCAT-AP-NL</a></li><li class="tocline"><a class="tocxref" href="#409368F9"><bdi class="secno">4.2.4 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19115 (INSPIRE)</a></li><li class="tocline"><a class="tocxref" href="#409368F9a"><bdi class="secno">4.2.5 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19119 (INSPIRE)</a></li></ol></li><li class="tocline"><a class="tocxref" href="#37E1B35B"><bdi class="secno">4.3 </bdi>Beschikbaar stellen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#289E9E05"><bdi class="secno">4.3.1 </bdi>API</a></li><li class="tocline"><a class="tocxref" href="#420E7103"><bdi class="secno">4.3.2 </bdi>Bulkdownload</a></li><li class="tocline"><a class="tocxref" href="#41325C33"><bdi class="secno">4.3.3 </bdi>Overige documentatie</a></li><li class="tocline"><a class="tocxref" href="#14E940CF"><bdi class="secno">4.3.4 </bdi>Contactpunt</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#7BE46384"><bdi class="secno">5. </bdi>Vereisten thema Geospatiale data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#1128D4E8"><bdi class="secno">5.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#3C8F1C2E"><bdi class="secno">5.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#3EEAEDCB"><bdi class="secno">5.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#5C0050A5"><bdi class="secno">6. </bdi>Vereisten thema Aardobservatie en milieu</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#382BA63C"><bdi class="secno">6.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#3022960A"><bdi class="secno">6.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#6C6CD0B6"><bdi class="secno">6.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#5B36A649"><bdi class="secno">7. </bdi>Vereisten thema Meteorologische data</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#35D6B842"><bdi class="secno">7.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#156F18BD"><bdi class="secno">7.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#046BBC26"><bdi class="secno">7.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#457E4791"><bdi class="secno">8. </bdi>Vereisten thema Statistiek</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#15102A3E"><bdi class="secno">8.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#283153A2"><bdi class="secno">8.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#07622FCB"><bdi class="secno">8.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#338F707A"><bdi class="secno">9. </bdi>Vereisten thema Bedrijven en eigendom van bedrijven</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#09E5F961"><bdi class="secno">9.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#569CAE7E"><bdi class="secno">9.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#53DEF0B6"><bdi class="secno">9.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#3855C198"><bdi class="secno">10. </bdi>Vereisten thema Mobiliteit</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#2AC56743"><bdi class="secno">10.1 </bdi>Data</a></li><li class="tocline"><a class="tocxref" href="#72173374"><bdi class="secno">10.2 </bdi>Metadata</a></li><li class="tocline"><a class="tocxref" href="#7F1DD93B"><bdi class="secno">10.3 </bdi>Beschikbaar stellen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#04CFC1BA"><bdi class="secno">11. </bdi>Rapportage</a></li><li class="tocline"><a class="tocxref" href="#2831FFFB"><bdi class="secno">12. </bdi>Checklist</a></li><li class="tocline"><a class="tocxref" href="#757F4DEB"><bdi class="secno">13. </bdi>Bijlage</a></li></ol></nav>
 
   
-  <section id="introductie"><h2 id="06C37D5F"><bdi class="secno">1. </bdi>Introductie</h2><p>In de Europese Open Data Richtlijn (EU) 2019/1024 wijst de Europese Commissie een lijst met thematische categorieën van hoogwaardige datasets (de ‘High Value Datasets’ (HVD)) aan. Hoofddoel van de HVD is om ervoor te zorgen dat overheidsgegevens met een groot sociaaleconomisch potentieel bij minimale wettelijke en technische beperkingen kosteloos beschikbaar worden gesteld voor hergebruik. Op 21 december 2022 is de Uitvoeringsverordening HVD besloten die wettelijke verplichtingen oplegt betreffende de high value datasets.<br></p>
+  <section id="introductie"><div class="header-wrapper"><h2 id="06C37D5F"><bdi class="secno">1. </bdi>Introductie</h2><a class="self-link" href="#06C37D5F" aria-label="Permalink for Section 1."></a></div><p>In de Europese Open Data Richtlijn (EU) 2019/1024 wijst de Europese Commissie een lijst met thematische categorieën van hoogwaardige datasets (de ‘High Value Datasets’ (HVD)) aan. Hoofddoel van de HVD is om ervoor te zorgen dat overheidsgegevens met een groot sociaaleconomisch potentieel bij minimale wettelijke en technische beperkingen kosteloos beschikbaar worden gesteld voor hergebruik. Op 21 december 2022 is de Uitvoeringsverordening HVD besloten die wettelijke verplichtingen oplegt betreffende de high value datasets.<br></p>
 <p>Geonovum ondersteunt het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties en de Nederlandse dataproviders bij de invoering van HVD in Nederland.<br></p>
 <p>Deze handreiking HVD is een handreiking met informatie om te voldoen aan de (technische) HVD-verplichtingen. Deze HVD-handreiking is bedoeld voor de HVD-dataproviders, die datasets voor HVD ontsluiten. Voor meer algemene informatie over HVD verwijzen we graag naar de <a href="https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/#high-value-data-lijst" target="_blank">HVD paragraaf</a> in de <a href="https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/" target="_blank">Handreiking EU informatie m.b.t. digitale en data-strategie</a>.<br></p>
 <p>De opbouw van de HVD-handreiking is gebaseerd op de verschillende processtappen die de dataproviders doorlopen. <br></p>
-<section id="doelgroep"><h3 id="10AF0A77"><bdi class="secno">1.1 </bdi>Doelgroep</h3><p>Deze HVD-handreiking bedient meerdere doelgroepen, maar richt zich in eerste instantie op partijen die verantwoordelijk zijn voor de uitvoering van HVD. Daarnaast is de informatie ook relevant voor andere partijen die aan slag gaan met HVD. Het belangrijkste doel van deze handreiking is om het werkproces inzichtelijk te maken en kennis hierover op een overzichtelijke manier ter beschikking te stellen.<br></p>
-<section id="uitvoerders"><h4 id="4814E9DB"><bdi class="secno">1.1.1 </bdi>Uitvoerders</h4><p>Onder partijen die verantwoordelijk zijn voor de uitvoering verstaan wij die personen en organisaties die praktisch en technisch met HVD aan de slag gaan. Dat gaat hier concreet om de Nederlandse dataproviders. Zij zullen de processtappen uitvoeren die nodig zijn om te voldoen aan de uitvoeringsverordening HVD. Ook zijn zij verantwoordelijk voor het publiceren van de metadata en aanvullende documentatie en het ontsluiten van de data via API’s. Dit kan door verschillende personen binnen een organisatie uitgevoerd worden, zoals data-beheerders, applicatie-specialisten, dba’ers van ruimtelijke databases en ICT'ers.<br></p>
-</section><section id="beleidsmakers"><h4 id="21BEA824"><bdi class="secno">1.1.2 </bdi>Beleidsmakers</h4><p>De handreiking is daarmee momenteel meer technisch dan organisatorisch ingestoken. Ook beleidmakers en managers krijgen met HVD te maken. Zij zullen ook praktisch met HVD aan de slag gaan, maar op een andere manier dan de technische beheerders, GIS-specialisten en ICT'ers. Toch kan het verhelderend zijn de handreiking te lezen om een idee te krijgen van het type werk dat voor HVD moet worden uitgevoerd.<br></p>
-</section></section><section id="processtappen"><h3 id="6E27898C"><bdi class="secno">1.2 </bdi>Processtappen</h3><p>Het HVD-implementatieproces is, na het&nbsp;aanmerken&nbsp;van de dataprovider en het vervolgens&nbsp;inrichten van de eigen organisatie, opgedeeld in drie technische stappen:<br></p>
+<section id="doelgroep"><div class="header-wrapper"><h3 id="10AF0A77"><bdi class="secno">1.1 </bdi>Doelgroep</h3><a class="self-link" href="#10AF0A77" aria-label="Permalink for Section 1.1"></a></div><p>Deze HVD-handreiking bedient meerdere doelgroepen, maar richt zich in eerste instantie op partijen die verantwoordelijk zijn voor de uitvoering van HVD. Daarnaast is de informatie ook relevant voor andere partijen die aan slag gaan met HVD. Het belangrijkste doel van deze handreiking is om het werkproces inzichtelijk te maken en kennis hierover op een overzichtelijke manier ter beschikking te stellen.<br></p>
+<section id="uitvoerders"><div class="header-wrapper"><h4 id="4814E9DB"><bdi class="secno">1.1.1 </bdi>Uitvoerders</h4><a class="self-link" href="#4814E9DB" aria-label="Permalink for Section 1.1.1"></a></div><p>Onder partijen die verantwoordelijk zijn voor de uitvoering verstaan wij die personen en organisaties die praktisch en technisch met HVD aan de slag gaan. Dat gaat hier concreet om de Nederlandse dataproviders. Zij zullen de processtappen uitvoeren die nodig zijn om te voldoen aan de uitvoeringsverordening HVD. Ook zijn zij verantwoordelijk voor het publiceren van de metadata en aanvullende documentatie en het ontsluiten van de data via API’s. Dit kan door verschillende personen binnen een organisatie uitgevoerd worden, zoals data-beheerders, applicatie-specialisten, dba’ers van ruimtelijke databases en ICT'ers.<br></p>
+</section><section id="beleidsmakers"><div class="header-wrapper"><h4 id="21BEA824"><bdi class="secno">1.1.2 </bdi>Beleidsmakers</h4><a class="self-link" href="#21BEA824" aria-label="Permalink for Section 1.1.2"></a></div><p>De handreiking is daarmee momenteel meer technisch dan organisatorisch ingestoken. Ook beleidmakers en managers krijgen met HVD te maken. Zij zullen ook praktisch met HVD aan de slag gaan, maar op een andere manier dan de technische beheerders, GIS-specialisten en ICT'ers. Toch kan het verhelderend zijn de handreiking te lezen om een idee te krijgen van het type werk dat voor HVD moet worden uitgevoerd.<br></p>
+</section></section><section id="processtappen"><div class="header-wrapper"><h3 id="6E27898C"><bdi class="secno">1.2 </bdi>Processtappen</h3><a class="self-link" href="#6E27898C" aria-label="Permalink for Section 1.2"></a></div><p>Het HVD-implementatieproces is, na het&nbsp;aanmerken&nbsp;van de dataprovider en het vervolgens&nbsp;inrichten van de eigen organisatie, opgedeeld in drie technische stappen:<br></p>
 <ul><li><a href="#37B269C7">Data</a></li>
 <li><a href="#650CD6EF">Metadata</a></li>
 <li><a href="#37E1B35B">Beschikbaar stellen</a>
@@ -213,58 +1485,58 @@ body:has(input[name=color-scheme][value=dark]:checked) .hljs{
 </li>
 </ul><p>In <a href="#207C051B">hoofdstuk 4</a> is informatie over de afzonderlijke stappen die voor alle thema’s en datasets gelden beschreven. In de hoofdstukken daarna zijn dezelfde stappen beschreven met specifieke informatie die alleen geldt voor de respectievelijke thema’s. Per dataset moeten daarom de stappen doorlopen worden uit hoofdstuk 4 plus de stappen uit het betreffende hoofdstuk.<br></p>
 <p>Bij het publiceren van de uitvoeringsverordening HVD is geen rekening gehouden met processtappen die een technisch data-beheerder of geo-informatie specialist moet ondernemen om de data conform HVD te ontsluiten. Deze handreiking helpt de dataproviders om het werkproces inzichtelijk te maken. In <a href="#2831FFFB">hoofdstuk 12</a> is een checklist opgenomen van alle stappen die een dataprovider dient te doorlopen om een dataset inclusief services en documentatie te publiceren conform HVD vereisten.</p>
-</section><section id="deadlines"><h3 id="55C1B036"><bdi class="secno">1.3 </bdi>Deadlines</h3><p>Op 21 december 2022 is de Uitvoeringsverordening tot vaststelling van een lijst met specifieke high value datasets en de regelingen voor publicatie en hergebruik van die gegevens besloten. Deze uitvoeringsverordening heeft de kracht van wet ongeacht de omzetting van de Open Data richtlijn in de Nederlandse Wet Hergebruik van Overheidsinformatie. De wettelijke verplichtingen van de high value datasets staan daarmee volledig op zichzelf. De eisen in de uitvoeringsverordening HVD moesten uiterlijk per 9 juni 2024 door iedere lidstaat vervuld zijn.  <br></p>
+</section><section id="deadlines"><div class="header-wrapper"><h3 id="55C1B036"><bdi class="secno">1.3 </bdi>Deadlines</h3><a class="self-link" href="#55C1B036" aria-label="Permalink for Section 1.3"></a></div><p>Op 21 december 2022 is de Uitvoeringsverordening tot vaststelling van een lijst met specifieke high value datasets en de regelingen voor publicatie en hergebruik van die gegevens besloten. Deze uitvoeringsverordening heeft de kracht van wet ongeacht de omzetting van de Open Data richtlijn in de Nederlandse Wet Hergebruik van Overheidsinformatie. De wettelijke verplichtingen van de high value datasets staan daarmee volledig op zichzelf. De eisen in de uitvoeringsverordening HVD moesten uiterlijk per 9 juni 2024 door iedere lidstaat vervuld zijn.  <br></p>
 <p>Het ministerie van Binnenlandse Zaken heeft destijds een gefaseerde aanpak voorgesteld, zie <a href="#3280DEA1">Nederlandse ambitie HVD</a>.</p>
-</section><section id="bronnen"><h3 id="6A547147"><bdi class="secno">1.4 </bdi>Bronnen</h3><p>Achtergrond, doelen, vereisten en overige informatie over de HVD is te vinden in de onderstaande, door de EU gepubliceerde documenten:<br>
+</section><section id="bronnen"><div class="header-wrapper"><h3 id="6A547147"><bdi class="secno">1.4 </bdi>Bronnen</h3><a class="self-link" href="#6A547147" aria-label="Permalink for Section 1.4"></a></div><p>Achtergrond, doelen, vereisten en overige informatie over de HVD is te vinden in de onderstaande, door de EU gepubliceerde documenten:<br>
 <br></p>
 <ul><li><a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32019L1024" target="_blank">EU Open Data richtlijn (ODD)</a></li>
 <li><a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138" target="_blank">Uitvoeringsverordening tot vaststelling van een lijst met specifieke hoogwaardige datasets en de regelingen voor publicatie en hergebruik van die gegevens</a></li>
 <li>Algemene <a href="https://data.europa.eu/nl" target="_blank">website van de EU over open data</a></li>
-</ul></section><section id="over-deze-handreiking"><h3 id="375880A5"><bdi class="secno">1.5 </bdi>Over deze handreiking</h3><section id="hvd-is-nog-steeds-in-beweging"><h4 id="3567F8EA"><bdi class="secno">1.5.1 </bdi>HVD is nog steeds in beweging</h4><p>HVD is nog steeds in beweging. Dat betekent dat nog niet alles over HVD gezegd is. Als er aanpassingen zijn, dan wordt deze handreiking daarop aangepast.<br></p>
+</ul></section><section id="over-deze-handreiking"><div class="header-wrapper"><h3 id="375880A5"><bdi class="secno">1.5 </bdi>Over deze handreiking</h3><a class="self-link" href="#375880A5" aria-label="Permalink for Section 1.5"></a></div><section id="hvd-is-nog-steeds-in-beweging"><div class="header-wrapper"><h4 id="3567F8EA"><bdi class="secno">1.5.1 </bdi>HVD is nog steeds in beweging</h4><a class="self-link" href="#3567F8EA" aria-label="Permalink for Section 1.5.1"></a></div><p>HVD is nog steeds in beweging. Dat betekent dat nog niet alles over HVD gezegd is. Als er aanpassingen zijn, dan wordt deze handreiking daarop aangepast.<br></p>
 <p>Verwacht hier echter niet alles over HVD. De insteek is om&nbsp;<i>die</i>&nbsp;informatie te verstrekken die nodig is om data volgens de uitvoeringsverordening HVD beschikbaar te kunnen stellen. De meest complete bron van informatie is de uitvoeringsverordening zelf. <br></p>
 <p>Het detail van de handreiking slaat het software-niveau over; het is geen&nbsp;<i>how to</i>&nbsp;die uitlegt hoe je in specifieke software bepaalde functionaliteit oproept, of uitvoert. Wel reikt de handreiking principes of mechanismen aan.</p>
-</section><section id="hvd-helpdesk"><h4 id="2BBF3ADD"><bdi class="secno">1.5.2 </bdi>HVD Helpdesk</h4><p>We proberen via deze handreiking zoveel mogelijk informatie over HVD te delen. Heb je toch nog een vraag over HVD, stuur dan een e-mail naar&nbsp;<a href="mailto:HVD@geonovum.nl" target="_blank">HVD@geonovum.nl</a>.<br></p>
+</section><section id="hvd-helpdesk"><div class="header-wrapper"><h4 id="2BBF3ADD"><bdi class="secno">1.5.2 </bdi>HVD Helpdesk</h4><a class="self-link" href="#2BBF3ADD" aria-label="Permalink for Section 1.5.2"></a></div><p>We proberen via deze handreiking zoveel mogelijk informatie over HVD te delen. Heb je toch nog een vraag over HVD, stuur dan een e-mail naar&nbsp;<a href="mailto:HVD@geonovum.nl" target="_blank">HVD@geonovum.nl</a>.<br></p>
 <p>In de Handreiking EU Informatie m.b.t. digitale en data-strategie is zoals al eerder aangegeven algemene informatie over&nbsp;<a href="https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/#high-value-data-lijst" target="_blank">HVD</a>&nbsp;te vinden.</p>
 </section></section></section>
-  <section id="nederlandse-hvd-data"><h2 id="7F3DC99C"><bdi class="secno">2. </bdi>Nederlandse HVD data</h2><p>De uitvoeringsverordening HVD bepaalt in haar <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage</a> welke overheidsdata verplicht als open data moet worden gepubliceerd. Het staat landen vrij verder te gaan dan de uitvoeringsverordening voorschrijft, en t.a.v. de hoeveelheid data worden landen daartoe ook expliciet aangemoedigd. Unie of nationale wettelijke vereisten die verder gaan blijven onverminderd van kracht.</p>
-<section id="nederlandse-ambitie-hvd"><h3 id="3280DEA1"><bdi class="secno">2.1 </bdi>Nederlandse ambitie HVD</h3><p>Het ministerie van BZK heeft destijds een gefaseerde implementatie voorgesteld, gebaseerd op de verwachte inspanning die nodig was voor ontsluiting conform de HVD vereisten. <br></p>
-<section id="data-met-een-api-en-of-bulkdownload"><h4 id="3F2D5E2B"><bdi class="secno">2.1.1 </bdi>Data met een API en/of bulkdownload</h4><p>In Nederland zijn veel datasets die in de uitvoeringsverordening HVD zijn opgenomen al als open data via een API en/of als bulkdownload (Atom) beschikbaar. Dat zijn datasets die al voor INSPIRE worden ontsloten, datasets die al via landelijke voorzieningen worden ontsloten en ook de statistische en meteorologische data. De focus lag eerst op het conform de HVD vereisten beschikbaar maken van deze data. De planning was om deze datasets uiterlijk voor 9 juni 2024 conform HVD vereisten beschikbaar te stellen.</p>
-</section><section id="data-die-nog-geen-api-of-bulkdownload-atom-heeft"><h4 id="07542A6B"><bdi class="secno">2.1.2 </bdi>Data die nog geen API of bulkdownload (atom) heeft</h4><p>Voor data die onder een HVD thema valt, maar die nog niet als open data via API of bulkdownload werd ontsloten, werd een andere tijdslijn gehanteerd. 
+  <section id="nederlandse-hvd-data"><div class="header-wrapper"><h2 id="7F3DC99C"><bdi class="secno">2. </bdi>Nederlandse HVD data</h2><a class="self-link" href="#7F3DC99C" aria-label="Permalink for Section 2."></a></div><p>De uitvoeringsverordening HVD bepaalt in haar <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage</a> welke overheidsdata verplicht als open data moet worden gepubliceerd. Het staat landen vrij verder te gaan dan de uitvoeringsverordening voorschrijft, en t.a.v. de hoeveelheid data worden landen daartoe ook expliciet aangemoedigd. Unie of nationale wettelijke vereisten die verder gaan blijven onverminderd van kracht.</p>
+<section id="nederlandse-ambitie-hvd"><div class="header-wrapper"><h3 id="3280DEA1"><bdi class="secno">2.1 </bdi>Nederlandse ambitie HVD</h3><a class="self-link" href="#3280DEA1" aria-label="Permalink for Section 2.1"></a></div><p>Het ministerie van BZK heeft destijds een gefaseerde implementatie voorgesteld, gebaseerd op de verwachte inspanning die nodig was voor ontsluiting conform de HVD vereisten. <br></p>
+<section id="data-met-een-api-en-of-bulkdownload"><div class="header-wrapper"><h4 id="3F2D5E2B"><bdi class="secno">2.1.1 </bdi>Data met een API en/of bulkdownload</h4><a class="self-link" href="#3F2D5E2B" aria-label="Permalink for Section 2.1.1"></a></div><p>In Nederland zijn veel datasets die in de uitvoeringsverordening HVD zijn opgenomen al als open data via een API en/of als bulkdownload (Atom) beschikbaar. Dat zijn datasets die al voor INSPIRE worden ontsloten, datasets die al via landelijke voorzieningen worden ontsloten en ook de statistische en meteorologische data. De focus lag eerst op het conform de HVD vereisten beschikbaar maken van deze data. De planning was om deze datasets uiterlijk voor 9 juni 2024 conform HVD vereisten beschikbaar te stellen.</p>
+</section><section id="data-die-nog-geen-api-of-bulkdownload-atom-heeft"><div class="header-wrapper"><h4 id="07542A6B"><bdi class="secno">2.1.2 </bdi>Data die nog geen API of bulkdownload (atom) heeft</h4><a class="self-link" href="#07542A6B" aria-label="Permalink for Section 2.1.2"></a></div><p>Voor data die onder een HVD thema valt, maar die nog niet als open data via API of bulkdownload werd ontsloten, werd een andere tijdslijn gehanteerd. 
 Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform HVD vereisten, werd destijds voorgesteld om, waar nodig, de periode tussen de officiële implementatie-deadline van 9 juni 2024 en de eerste rapportage over HVD op 9 februari 2025 te benutten. Dit betrof de Nederlandse implementatieplanning en geen verlenging van de wettelijke implementatietermijn.</p>
-</section><section id="milieurichtlijnen"><h4 id="000BEA28"><bdi class="secno">2.1.3 </bdi>Milieurichtlijnen </h4><p>Voor de eerste helft van 2024 was voorzien om voor de dertigtal milieurichtlijnen, vallende onder het thema Aardobservatie en milieu, verder in te zetten op het verhelderen welke datasets er voor de HVD ontsloten moeten worden. Deze ketens zijn complex met meerdere stakeholders: een beleidsverantwoordelijke, aanleverende en uitvoerende organisaties. Dit vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
-</section><section id="overige-data-onder-inspire-thema-s"><h4 id="1C790CF7"><bdi class="secno">2.1.4 </bdi>Overige data onder INSPIRE thema’s</h4><p>Datasets die in de HVD genoemd worden en onder INSPIRE thema’s vallen, betreffen datasets die voor INSPIRE zijn aangemerkt: het gaat zowel om geharmoniseerde datasets als om rijkere brondata. Daarnaast gaat het om de overige data die onder de INSPIRE thema’s valt (aanvullend op de meest geschikte INSPIRE dataset). Niet al deze data is al bij de dataproviders in scope en vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
-</section><section id="historie-en-meerdere-schaalniveaus"><h4 id="313A749C"><bdi class="secno">2.1.5 </bdi>Historie en meerdere schaalniveaus</h4><p>Het ontsluiten van historische data en data in verschillende schaalniveaus (waar relevant) is vaak nog niet bij de dataprovider in scope en vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
-</section><section id="optimalisatie"><h4 id="720A4DBC"><bdi class="secno">2.1.6 </bdi>Optimalisatie</h4><p>In de uitvoeringsverordening HVD wordt ingezet op het beschikbaar maken voor hergebruik. Het verbeteren van de API’s voor hergebruik en aansluiten bij veel gebruikte dataformaten is een continu proces. Bij de ontsluiting van data als HVD, zal dit in eerste instantie nog niet altijd optimaal zijn. Na de ontsluiting conform HVD vereisten, wordt doorontwikkeling onderdeel van het reguliere werk- en beheerproces.</p>
-</section></section><section id="aanmerken"><h3 id="35938FAC"><bdi class="secno">2.2 </bdi>Aanmerken</h3><p>In Nederland is het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK) verantwoordelijk voor de invoering van HVD. Indien een (overheids)partij beschikt over een dataset die past binnen een HVD thema, is deze partij verplicht deze gegevens conform de uitvoeringsverordening HVD te ontsluiten.<br></p>
+</section><section id="milieurichtlijnen"><div class="header-wrapper"><h4 id="000BEA28"><bdi class="secno">2.1.3 </bdi>Milieurichtlijnen </h4><a class="self-link" href="#000BEA28" aria-label="Permalink for Section 2.1.3"></a></div><p>Voor de eerste helft van 2024 was voorzien om voor de dertigtal milieurichtlijnen, vallende onder het thema Aardobservatie en milieu, verder in te zetten op het verhelderen welke datasets er voor de HVD ontsloten moeten worden. Deze ketens zijn complex met meerdere stakeholders: een beleidsverantwoordelijke, aanleverende en uitvoerende organisaties. Dit vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
+</section><section id="overige-data-onder-inspire-thema-s"><div class="header-wrapper"><h4 id="1C790CF7"><bdi class="secno">2.1.4 </bdi>Overige data onder INSPIRE thema’s</h4><a class="self-link" href="#1C790CF7" aria-label="Permalink for Section 2.1.4"></a></div><p>Datasets die in de HVD genoemd worden en onder INSPIRE thema’s vallen, betreffen datasets die voor INSPIRE zijn aangemerkt: het gaat zowel om geharmoniseerde datasets als om rijkere brondata. Daarnaast gaat het om de overige data die onder de INSPIRE thema’s valt (aanvullend op de meest geschikte INSPIRE dataset). Niet al deze data is al bij de dataproviders in scope en vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
+</section><section id="historie-en-meerdere-schaalniveaus"><div class="header-wrapper"><h4 id="313A749C"><bdi class="secno">2.1.5 </bdi>Historie en meerdere schaalniveaus</h4><a class="self-link" href="#313A749C" aria-label="Permalink for Section 2.1.5"></a></div><p>Het ontsluiten van historische data en data in verschillende schaalniveaus (waar relevant) is vaak nog niet bij de dataprovider in scope en vraagt meer tijd om in beeld te krijgen. Hiervoor werd destijds uitgegaan van een implementatietermijn tot uiterlijk 9 februari 2025.</p>
+</section><section id="optimalisatie"><div class="header-wrapper"><h4 id="720A4DBC"><bdi class="secno">2.1.6 </bdi>Optimalisatie</h4><a class="self-link" href="#720A4DBC" aria-label="Permalink for Section 2.1.6"></a></div><p>In de uitvoeringsverordening HVD wordt ingezet op het beschikbaar maken voor hergebruik. Het verbeteren van de API’s voor hergebruik en aansluiten bij veel gebruikte dataformaten is een continu proces. Bij de ontsluiting van data als HVD, zal dit in eerste instantie nog niet altijd optimaal zijn. Na de ontsluiting conform HVD vereisten, wordt doorontwikkeling onderdeel van het reguliere werk- en beheerproces.</p>
+</section></section><section id="aanmerken"><div class="header-wrapper"><h3 id="35938FAC"><bdi class="secno">2.2 </bdi>Aanmerken</h3><a class="self-link" href="#35938FAC" aria-label="Permalink for Section 2.2"></a></div><p>In Nederland is het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK) verantwoordelijk voor de invoering van HVD. Indien een (overheids)partij beschikt over een dataset die past binnen een HVD thema, is deze partij verplicht deze gegevens conform de uitvoeringsverordening HVD te ontsluiten.<br></p>
 <p>Het ministerie zal deze partij (de dataprovider) aanmerken als HVD dataprovider. De dataproviders zorgen ervoor dat gegevens conform de eisen uit de uitvoeringsverordening HVD vindbaar, toegankelijk en beschikbaar worden gesteld.<br></p>
-<section id="aanmerkingsregister"><h4 id="62E0F336"><bdi class="secno">2.2.1 </bdi>Aanmerkingsregister</h4><p>Om inzicht te bieden in welke Nederlandse datasets voor HVD zijn aangemerkt, stelt het Ministerie van BZK het&nbsp;<a href="https://www.aanmerking.nl/" target="_blank">Aanmerkingsregister</a>&nbsp;beschikbaar. Het register is openbaar en online toegankelijk. In dit register wordt naast de HVD aanmerking ook de INSPIRE aanmerking bijgehouden.<br></p>
+<section id="aanmerkingsregister"><div class="header-wrapper"><h4 id="62E0F336"><bdi class="secno">2.2.1 </bdi>Aanmerkingsregister</h4><a class="self-link" href="#62E0F336" aria-label="Permalink for Section 2.2.1"></a></div><p>Om inzicht te bieden in welke Nederlandse datasets voor HVD zijn aangemerkt, stelt het Ministerie van BZK het&nbsp;<a href="https://www.aanmerking.nl/" target="_blank">Aanmerkingsregister</a>&nbsp;beschikbaar. Het register is openbaar en online toegankelijk. In dit register wordt naast de HVD aanmerking ook de INSPIRE aanmerking bijgehouden.<br></p>
 <p>Het doel van het aanmerkingsregister is meervoudig:<br></p>
 <ul><li>In het aanmerkingsregister worden de aanmerkingen en wijzigingen op de aanmerkingen bijgehouden door het ministerie van BZK;</li>
 <li>Via het aanmerkingsregister kan iedereen de voortgang van de HVD (en INSPIRE) implementatie volgen;</li>
 <li>Vanuit het aanmerkingsregister is er ook een directe link naar de publicatie van de metadata van betreffende dataset in het&nbsp;<a href="https://www.nationaalgeoregister.nl/" target="_blank">Nationaal Georegister (NGR)</a> en <a href="https://data.overheid.nl/ " target="_blank">data.overheid.nl</a>. De dataset zelf is via de metadata te raadplegen.</li>
 </ul><p>In het openbare gedeelte kan de bezoeker de&nbsp;<a href="https://www.aanmerking.nl/aanmerkingsregister" target="_blank">aanmerkingen</a>&nbsp;bekijken en selecties maken op bijvoorbeeld dataprovider en thema. Ook kan de bezoeker een dataset&nbsp;<a href="https://www.aanmerking.nl/aanmelden-dataset" target="_blank">aanmelden</a>&nbsp;als de bezoeker een dataset mist in het overzicht of denkt dat een bepaalde dataset wel in aanmerking komt voor HVD.<br></p>
 <p>Naast een openbaar gedeelte heeft het aanmerkingregister ook een gesloten gedeelte voor de dataproviders. De gesloten omgeving voorziet in extra functionaliteit om het aanmerkings- en implementatieproces te ondersteunen. Binnen deze omgeving kunnen dataproviders per dataset de directe link opnemen naar de publicatie van de metadata van betreffende dataset in het NGR of andere metadata registers. Ook kan de dataprovider een&nbsp;wijzigingsverzoek&nbsp;indienen. Daarnaast kan de dataprovider alle eigen datasets exporteren naar een Excel-bestand.<br></p>
-</section><section id="wijziging-van-de-aanmerking"><h4 id="3045D0CB"><bdi class="secno">2.2.2 </bdi>Wijziging van de aanmerking</h4><p>In sommige gevallen kan een aangemerkte organisatie niet langer optreden als dataprovider voor een of meer HVD thema’s, of onderdelen daarvan. Dit kan om verschillende redenen, bijvoorbeeld:<br></p>
+</section><section id="wijziging-van-de-aanmerking"><div class="header-wrapper"><h4 id="3045D0CB"><bdi class="secno">2.2.2 </bdi>Wijziging van de aanmerking</h4><a class="self-link" href="#3045D0CB" aria-label="Permalink for Section 2.2.2"></a></div><p>In sommige gevallen kan een aangemerkte organisatie niet langer optreden als dataprovider voor een of meer HVD thema’s, of onderdelen daarvan. Dit kan om verschillende redenen, bijvoorbeeld:<br></p>
 <ul><li>De dataset is onvolledig;</li>
 <li>Door veranderend beleid of wettelijke verplichting wordt de dataset niet langer beheerd;</li>
 <li>Een andere organisatie gaat de dataset beheren of beschikbaar stellen.</li>
 </ul>
-</section></section><section id="organisatie"><h3 id="32E2A2CE"><bdi class="secno">2.3 </bdi>Organisatie</h3><p>Het inrichten van de organisatie en het exacte werkproces zal per organisatie en per dataset verschillen. Aandachtspunt is dat HVD niet eenmalig is, maar juist een doorlopend proces. Wanneer de processtappen zijn doorlopen en de dataprovider ‘conform HVD’ opereert, is het belangrijk dat de processtappen in de lijn worden opgenomen en dat de activiteiten van alle processtappen bij het dagelijkse beheer worden opgenomen.</p>
+</section></section><section id="organisatie"><div class="header-wrapper"><h3 id="32E2A2CE"><bdi class="secno">2.3 </bdi>Organisatie</h3><a class="self-link" href="#32E2A2CE" aria-label="Permalink for Section 2.3"></a></div><p>Het inrichten van de organisatie en het exacte werkproces zal per organisatie en per dataset verschillen. Aandachtspunt is dat HVD niet eenmalig is, maar juist een doorlopend proces. Wanneer de processtappen zijn doorlopen en de dataprovider ‘conform HVD’ opereert, is het belangrijk dat de processtappen in de lijn worden opgenomen en dat de activiteiten van alle processtappen bij het dagelijkse beheer worden opgenomen.</p>
 <p>HVD is namelijk geen project, maar onderdeel van het dagelijkse werkproces!</p>
-<section id="afstemmen-binnen-nederland"><h4 id="4D2A049F"><bdi class="secno">2.3.1 </bdi>Afstemmen binnen Nederland</h4><p>In Nederland vindt periodiek een operationeel overleg HVD plaats.</p>
+<section id="afstemmen-binnen-nederland"><div class="header-wrapper"><h4 id="4D2A049F"><bdi class="secno">2.3.1 </bdi>Afstemmen binnen Nederland</h4><a class="self-link" href="#4D2A049F" aria-label="Permalink for Section 2.3.1"></a></div><p>In Nederland vindt periodiek een operationeel overleg HVD plaats.</p>
 <p>Naast het operationeel overleg HVD is er het Tactisch beraad EU informatie. Zie voor meer informatie het dossier <a href="https://www.geonovum.nl/themas/europese-datastrategie" target="_blank">Europese datastrategie dossier</a> op de Geonovum site.</p>
 </section></section></section>
-  <section id="toelichting-uitvoeringsverordening"><h2 id="658AA99F"><bdi class="secno">3. </bdi>Toelichting uitvoeringsverordening</h2><section id="hoe-de-uitvoeringsverordening-te-lezen"><h3 id="6B73DD84"><bdi class="secno">3.1 </bdi>Hoe de uitvoeringsverordening te lezen</h3><p>De uitvoeringsverordening High Value Datasets (HVD) en de bijlage hierin, moeten gelezen worden in het kader van de Open Data richtlijn (ODD) zoals in het onderstaande figuur schematisch en ter illustratie is weergegeven. De vereisten zijn in de Open Data richtlijn abstract, en richting de tabel in de bijlage van de uitvoeringsverordening telkens concreter beschreven. De concrete beschrijvingen in de tabel in de bijlage vallen binnen de abstracte beschrijving van de Open Data richtlijn.&nbsp;</p>
+  <section id="toelichting-uitvoeringsverordening"><div class="header-wrapper"><h2 id="658AA99F"><bdi class="secno">3. </bdi>Toelichting uitvoeringsverordening</h2><a class="self-link" href="#658AA99F" aria-label="Permalink for Section 3."></a></div><section id="hoe-de-uitvoeringsverordening-te-lezen"><div class="header-wrapper"><h3 id="6B73DD84"><bdi class="secno">3.1 </bdi>Hoe de uitvoeringsverordening te lezen</h3><a class="self-link" href="#6B73DD84" aria-label="Permalink for Section 3.1"></a></div><p>De uitvoeringsverordening High Value Datasets (HVD) en de bijlage hierin, moeten gelezen worden in het kader van de Open Data richtlijn (ODD) zoals in het onderstaande figuur schematisch en ter illustratie is weergegeven. De vereisten zijn in de Open Data richtlijn abstract, en richting de tabel in de bijlage van de uitvoeringsverordening telkens concreter beschreven. De concrete beschrijvingen in de tabel in de bijlage vallen binnen de abstracte beschrijving van de Open Data richtlijn.&nbsp;</p>
 <p><img src="media/image2.jpg" alt="Schematische weergave van de relatie uitvoeringsverordening High Value Datasets (HVD), met de Open Data richtlijn (ODD)" style="width: 100%;"></p>
-</section><section id="verbinding-met-andere-europese-richtlijnen"><h3 id="5A325F91"><bdi class="secno">3.2 </bdi>Verbinding met andere Europese richtlijnen</h3><p>De <a href="https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/" target="_blank">Handreiking EU informatie m.b.t. digitale en data-strategie</a> geeft informatie over de (aankomende) Europese Verordeningen en Richtlijnen rond de Digitale Strategie en de Data Strategie. Hierin is ook een hoofdstuk over de Open Data richtlijn opgenomen en over high value datasets die in deze richtlijn benoemd zijn.<br></p>
-<section id="inspire-richtlijn"><h4 id="1547CDD1"><bdi class="secno">3.2.1 </bdi>INSPIRE richtlijn</h4><p>De uitvoeringsverordening HVD voegt een open data verplichting toe aan een reeks INSPIRE thema’s (25 van de 34) vallend onder de HVD thema’s Geospatiale data, Aardobservatie en milieu en Mobiliteit. Het betreft hier zowel de geharmoniseerde datasets als de rijkere brondatasets. Bij de implementatie van INSPIRE in Nederland is ervoor gekozen alleen de meest geschikte dataset aan te merken voor INSPIRE. Bij HVD gaat het niet alleen om deze meest geschikte dataset, het gaat ook om de overige datasets die onder de INSPIRE thema’s vallen.</p>
-</section><section id="verordening-inzake-gemeenschappelijk-landbouwbeleid-glb"><h4 id="1BC3F1EC"><bdi class="secno">3.2.2 </bdi>Verordening inzake Gemeenschappelijk Landbouwbeleid (GLB)</h4><p>Onder het HVD thema Geospatiale data vallen de referentiepercelen en de landbouwpercelen zoals benoemd in de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32013R1306" target="_blank">Verordening (EU) 1306/2013</a> inzake de financiering, het beheer en de monitoring van het gemeenschappelijk landbouwbeleid (GLB) onder de open data verplichting.<br></p>
-</section><section id="europese-richtlijn-milieu-informatie"><h4 id="2406B737"><bdi class="secno">3.2.3 </bdi>Europese richtlijn milieu-informatie</h4><p>Onder het HVD thema Aardobservatie en milieu is alle milieu-informatie in scope zoals genoemd in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32003L0004" target="_blank">Richtlijn 2003/4/EC</a> over publieke toegang tot milieu-informatie. </p>
-</section><section id="data-ontstaan-door-monitoring-en-rapportageverplichtingen"><h4 id="1A27368A"><bdi class="secno">3.2.4 </bdi>Data ontstaan door monitoring- en rapportageverplichtingen</h4><p>Onder het HVD thema Aardobservatie en milieu is, naast hierboven genoemde data, ook data in scope die door monitoring- en rapportageverplichtingen ontstaat t.a.v. lucht, klimaat, emissies, natuurbehoud en biodiversiteit, geluid, afval, water, milieuaansprakelijkheid en duurzame beleggingen. In de HVD is expliciet benoemd om welke artikelen uit 31 milieu gerelateerde richtlijnen het gaat. In <a href="#757F4DEB">Bijlage</a> is een overzicht opgenomen van alle milieurichtlijnen en een korte toelichting van de genoemde artikelen.<br></p>
+</section><section id="verbinding-met-andere-europese-richtlijnen"><div class="header-wrapper"><h3 id="5A325F91"><bdi class="secno">3.2 </bdi>Verbinding met andere Europese richtlijnen</h3><a class="self-link" href="#5A325F91" aria-label="Permalink for Section 3.2"></a></div><p>De <a href="https://docs.geostandaarden.nl/eu/handreiking-EU-informatie/" target="_blank">Handreiking EU informatie m.b.t. digitale en data-strategie</a> geeft informatie over de (aankomende) Europese Verordeningen en Richtlijnen rond de Digitale Strategie en de Data Strategie. Hierin is ook een hoofdstuk over de Open Data richtlijn opgenomen en over high value datasets die in deze richtlijn benoemd zijn.<br></p>
+<section id="inspire-richtlijn"><div class="header-wrapper"><h4 id="1547CDD1"><bdi class="secno">3.2.1 </bdi>INSPIRE richtlijn</h4><a class="self-link" href="#1547CDD1" aria-label="Permalink for Section 3.2.1"></a></div><p>De uitvoeringsverordening HVD voegt een open data verplichting toe aan een reeks INSPIRE thema’s (25 van de 34) vallend onder de HVD thema’s Geospatiale data, Aardobservatie en milieu en Mobiliteit. Het betreft hier zowel de geharmoniseerde datasets als de rijkere brondatasets. Bij de implementatie van INSPIRE in Nederland is ervoor gekozen alleen de meest geschikte dataset aan te merken voor INSPIRE. Bij HVD gaat het niet alleen om deze meest geschikte dataset, het gaat ook om de overige datasets die onder de INSPIRE thema’s vallen.</p>
+</section><section id="verordening-inzake-gemeenschappelijk-landbouwbeleid-glb"><div class="header-wrapper"><h4 id="1BC3F1EC"><bdi class="secno">3.2.2 </bdi>Verordening inzake Gemeenschappelijk Landbouwbeleid (GLB)</h4><a class="self-link" href="#1BC3F1EC" aria-label="Permalink for Section 3.2.2"></a></div><p>Onder het HVD thema Geospatiale data vallen de referentiepercelen en de landbouwpercelen zoals benoemd in de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32013R1306" target="_blank">Verordening (EU) 1306/2013</a> inzake de financiering, het beheer en de monitoring van het gemeenschappelijk landbouwbeleid (GLB) onder de open data verplichting.<br></p>
+</section><section id="europese-richtlijn-milieu-informatie"><div class="header-wrapper"><h4 id="2406B737"><bdi class="secno">3.2.3 </bdi>Europese richtlijn milieu-informatie</h4><a class="self-link" href="#2406B737" aria-label="Permalink for Section 3.2.3"></a></div><p>Onder het HVD thema Aardobservatie en milieu is alle milieu-informatie in scope zoals genoemd in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32003L0004" target="_blank">Richtlijn 2003/4/EC</a> over publieke toegang tot milieu-informatie. </p>
+</section><section id="data-ontstaan-door-monitoring-en-rapportageverplichtingen"><div class="header-wrapper"><h4 id="1A27368A"><bdi class="secno">3.2.4 </bdi>Data ontstaan door monitoring- en rapportageverplichtingen</h4><a class="self-link" href="#1A27368A" aria-label="Permalink for Section 3.2.4"></a></div><p>Onder het HVD thema Aardobservatie en milieu is, naast hierboven genoemde data, ook data in scope die door monitoring- en rapportageverplichtingen ontstaat t.a.v. lucht, klimaat, emissies, natuurbehoud en biodiversiteit, geluid, afval, water, milieuaansprakelijkheid en duurzame beleggingen. In de HVD is expliciet benoemd om welke artikelen uit 31 milieu gerelateerde richtlijnen het gaat. In <a href="#757F4DEB">Bijlage</a> is een overzicht opgenomen van alle milieurichtlijnen en een korte toelichting van de genoemde artikelen.<br></p>
 <p>Het thema Statistiek omvat datasets die ontstaan bij de rapportageverplichtingen op grond van een reeks statistiek gerelateerde richtlijnen en verordeningen.</p>
-</section><section id="richtlijnen-bedrijfsdocumenten-en-rekeningen"><h4 id="7AFE4A28"><bdi class="secno">3.2.5 </bdi>Richtlijnen bedrijfsdocumenten en -rekeningen</h4><p>Datasets over bedrijfsdocumenten en -rekeningen worden beschreven in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32013L0034" target="_blank">Richtlijn 2013/34/EU</a> betreffende de jaarlijkse financiële overzichten, geconsolideerde financiële overzichten en aanverwante verslagen van bepaalde ondernemingsvormen, en <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32004L0109" target="_blank">Richtlijn 2004/109/EG</a> betreffende de transparantievereisten die gelden voor informatie over uitgevende instellingen waarvan effecten tot de handel op een gereglementeerde markt zijn toegelaten.</p>
-</section><section id="richtlijn-betreffende-binnenwateren"><h4 id="247BFB0E"><bdi class="secno">3.2.6 </bdi>Richtlijn betreffende binnenwateren</h4><p>Het thema Mobiliteit omvat, naast INSPIRE data ook statische gegevens, dynamische gegevens en elektronische kaarten en navigatiekaarten voor de binnenvaart, zoals beschreven in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32005L0044" target="_blank">Richtlijn 2005/44/EG</a> betreffende geharmoniseerde River Information Services (RIS) op de binnenwateren. </p>
-</section></section><section id="historische-data"><h3 id="4CFA719E"><bdi class="secno">3.3 </bdi>Historische data</h3><p>In de uitvoeringsverordening HVD wordt bij drie thema’s ingegaan op historische data. Het betreft de thema’s:<br></p>
+</section><section id="richtlijnen-bedrijfsdocumenten-en-rekeningen"><div class="header-wrapper"><h4 id="7AFE4A28"><bdi class="secno">3.2.5 </bdi>Richtlijnen bedrijfsdocumenten en -rekeningen</h4><a class="self-link" href="#7AFE4A28" aria-label="Permalink for Section 3.2.5"></a></div><p>Datasets over bedrijfsdocumenten en -rekeningen worden beschreven in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32013L0034" target="_blank">Richtlijn 2013/34/EU</a> betreffende de jaarlijkse financiële overzichten, geconsolideerde financiële overzichten en aanverwante verslagen van bepaalde ondernemingsvormen, en <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32004L0109" target="_blank">Richtlijn 2004/109/EG</a> betreffende de transparantievereisten die gelden voor informatie over uitgevende instellingen waarvan effecten tot de handel op een gereglementeerde markt zijn toegelaten.</p>
+</section><section id="richtlijn-betreffende-binnenwateren"><div class="header-wrapper"><h4 id="247BFB0E"><bdi class="secno">3.2.6 </bdi>Richtlijn betreffende binnenwateren</h4><a class="self-link" href="#247BFB0E" aria-label="Permalink for Section 3.2.6"></a></div><p>Het thema Mobiliteit omvat, naast INSPIRE data ook statische gegevens, dynamische gegevens en elektronische kaarten en navigatiekaarten voor de binnenvaart, zoals beschreven in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32005L0044" target="_blank">Richtlijn 2005/44/EG</a> betreffende geharmoniseerde River Information Services (RIS) op de binnenwateren. </p>
+</section></section><section id="historische-data"><div class="header-wrapper"><h3 id="4CFA719E"><bdi class="secno">3.3 </bdi>Historische data</h3><a class="self-link" href="#4CFA719E" aria-label="Permalink for Section 3.3"></a></div><p>In de uitvoeringsverordening HVD wordt bij drie thema’s ingegaan op historische data. Het betreft de thema’s:<br></p>
 <ul><li>Aardobservatie en milieu</li>
 <li><span style="color: #000000;">Meteorologische data</span></li>
 <li>Statistiek</li>
@@ -273,21 +1545,21 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 <p>De Commissie heeft aangegeven (d.d. 8 november 2022) dat de benadering van historische gegevens waarschijnlijk per sector/thema zal verschillen. Mogelijk verschilt de benadering ook tussen lidstaten binnen één sector, aangezien de uitvoeringsverordening tot doel heeft de manier waarop relevante overheidsinstanties hun gegevens beheren niet te verstoren. Verschillende fora van relevante sectorale deskundigen zijn een goede ingang om aan te dringen op een meer geharmoniseerde aanpak in de gegeven sectoren.<br></p>
 <p>Bij het HVD thema Statistiek wordt uitgegaan van de vereisten zoals genoemd in de desbetreffende wetgeving en een startdatum voor tijdsreeksen uiterlijk op de datum waarop deze van toepassing is. Advies is om deze vereisten te volgen, en indien machine leesbare gegevens die verder teruggaan voorhanden zijn, ook die beschikbaar te stellen.<br></p>
 <p>Voor de gevalideerde klimaat observaties uit het HVD-thema Meteorologische data en het HVD-thema Aardobservatie en milieu zijn geen wettelijke kaders gegeven. Aangezien het beheer van de gegevens door de overheidsinstanties verschillend is en niet aangepast hoeft te worden, kan de data op eenzelfde manier worden ontsloten als in de lidstaat wordt gedaan. Daarbij wordt geadviseerd om voor het thema Aardobservatie en milieu wel overeenstemming te bereiken op EU-niveau om hergebruik gemakkelijker te maken.</p>
-</section><section id="schaalniveau-resolutie"><h3 id="3357033D"><bdi class="secno">3.4 </bdi>Schaalniveau/resolutie</h3><p>Bij vier van de zes thema’s beschreven in de uitvoeringsverordening HVD zijn verschillende schaalniveaus vereist. Het betreft de HVD thema’s: <br></p>
+</section><section id="schaalniveau-resolutie"><div class="header-wrapper"><h3 id="3357033D"><bdi class="secno">3.4 </bdi>Schaalniveau/resolutie</h3><a class="self-link" href="#3357033D" aria-label="Permalink for Section 3.4"></a></div><p>Bij vier van de zes thema’s beschreven in de uitvoeringsverordening HVD zijn verschillende schaalniveaus vereist. Het betreft de HVD thema’s: <br></p>
 <ul><li>Geospatiale data</li>
 <li>Aardobservatie en milieu</li>
 <li>Mobiliteit - Vervoersnetwerken</li>  
 <li>Meteorologische data</li>
 </ul><p>Voor de meeste datasets van de HVD thema’s Geospatiale data, Aardobservatie en milieu, en het subthema Vervoersnetwerken van het thema Mobiliteit, geldt: alle generalisatieniveaus die beschikbaar zijn tot de schaal van 1 op 5 000. Daarbij staat het volgende nog aanvullend aangegeven: In het geval datasets niet beschikbaar zijn op de in de bijlage van de uitvoeringsverordening HVD vermelde schaal, maar wel in (een) hogere ruimtelijke resolutie(s), moeten zij worden verstrekt in de beschikbare ruimtelijke resolutie.<br></p>
 <p>Voor HVD thema Meteorologische data geldt bij 1 subthema, namelijk gegevens uit modellen inzake numerieke weersverwachting (NWP-model), een resolutie vereiste. Ook hier is opgenomen dat indien het vereiste rasterniveau van 2,5 km niet gehaald kan worden, het best beschikbare raster gebruikt moet worden.</p>
-</section><section id="persoonsgegevens"><h3 id="5D2970DF"><bdi class="secno">3.5 </bdi>Persoonsgegevens</h3><p>Wanneer de beschikbaarstelling van HVD voor hergebruik gepaard gaat met de verwerking van persoonsgegevens, moet die verwerking plaatsvinden in overeenstemming met het Unierecht betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens, met name <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32016R0679">Verordening (EU) 2016/679</a> van het Europees Parlement en de Raad (AVG). Dit geldt ook voor alle bepalingen van intern recht waarin de toepassing van de AVG nader wordt gespecificeerd. Wanneer dit het geval is, moeten passende methoden en technieken (zoals generalisatie, aggregatie, onderdrukking, anonimisering, differentiële privacy of randomisering) toegepast worden om zoveel mogelijk gegevens beschikbaar te stellen voor hergebruik.</p>
+</section><section id="persoonsgegevens"><div class="header-wrapper"><h3 id="5D2970DF"><bdi class="secno">3.5 </bdi>Persoonsgegevens</h3><a class="self-link" href="#5D2970DF" aria-label="Permalink for Section 3.5"></a></div><p>Wanneer de beschikbaarstelling van HVD voor hergebruik gepaard gaat met de verwerking van persoonsgegevens, moet die verwerking plaatsvinden in overeenstemming met het Unierecht betreffende de bescherming van natuurlijke personen in verband met de verwerking van persoonsgegevens, met name <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32016R0679">Verordening (EU) 2016/679</a> van het Europees Parlement en de Raad (AVG). Dit geldt ook voor alle bepalingen van intern recht waarin de toepassing van de AVG nader wordt gespecificeerd. Wanneer dit het geval is, moeten passende methoden en technieken (zoals generalisatie, aggregatie, onderdrukking, anonimisering, differentiële privacy of randomisering) toegepast worden om zoveel mogelijk gegevens beschikbaar te stellen voor hergebruik.</p>
 </section></section>
-  <section id="algemene-vereisten-hvd"><h2 id="207C051B"><bdi class="secno">4. </bdi>Algemene vereisten HVD</h2><p>De technische vereisten die aan de datasets van elk thema worden gesteld, zijn vastgesteld in de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32019L1024" target="_blank">Open Data richtlijn</a>, de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138" target="_blank">Uitvoeringsverordening HVD</a> en in de bijlage van deze uitvoeringsverordening. Dit zijn de officiele documenten waarin de volledige vereisten zijn opgenomen. Op basis van deze documenten zijn in dit hoofdstuk de technische afspraken opgenomen die voor alle thema’s en alle datasets gelden die onder HVD vallen. Dit dient als hulpmiddel bij de implementatie. De vereisten zijn onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen. </p>
-<section id="data"><h3 id="37B269C7"><bdi class="secno">4.1 </bdi>Data</h3><section id="formaat"><h4 id="120E3368"><bdi class="secno">4.1.1 </bdi>Formaat</h4><p>Over het formaat waarin de data beschikbaar gesteld dient te worden, staat in de Open Data richtlijn dat dataproviders hun documenten beschikbaar stellen in de reeds bestaande formaten of talen en, indien mogelijk en passend, elektronisch, in formaten die open, machineleesbaar, toegankelijk, vindbaar en herbruikbaar zijn. Daarnaast dient het formaat zo veel mogelijk aan formele open standaarden te voldoen (artikel 5 (1)). <br></p>
+  <section id="algemene-vereisten-hvd"><div class="header-wrapper"><h2 id="207C051B"><bdi class="secno">4. </bdi>Algemene vereisten HVD</h2><a class="self-link" href="#207C051B" aria-label="Permalink for Section 4."></a></div><p>De technische vereisten die aan de datasets van elk thema worden gesteld, zijn vastgesteld in de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32019L1024" target="_blank">Open Data richtlijn</a>, de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138" target="_blank">Uitvoeringsverordening HVD</a> en in de bijlage van deze uitvoeringsverordening. Dit zijn de officiele documenten waarin de volledige vereisten zijn opgenomen. Op basis van deze documenten zijn in dit hoofdstuk de technische afspraken opgenomen die voor alle thema’s en alle datasets gelden die onder HVD vallen. Dit dient als hulpmiddel bij de implementatie. De vereisten zijn onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen. </p>
+<section id="data"><div class="header-wrapper"><h3 id="37B269C7"><bdi class="secno">4.1 </bdi>Data</h3><a class="self-link" href="#37B269C7" aria-label="Permalink for Section 4.1"></a></div><section id="formaat"><div class="header-wrapper"><h4 id="120E3368"><bdi class="secno">4.1.1 </bdi>Formaat</h4><a class="self-link" href="#120E3368" aria-label="Permalink for Section 4.1.1"></a></div><p>Over het formaat waarin de data beschikbaar gesteld dient te worden, staat in de Open Data richtlijn dat dataproviders hun documenten beschikbaar stellen in de reeds bestaande formaten of talen en, indien mogelijk en passend, elektronisch, in formaten die open, machineleesbaar, toegankelijk, vindbaar en herbruikbaar zijn. Daarnaast dient het formaat zo veel mogelijk aan formele open standaarden te voldoen (artikel 5 (1)). <br></p>
 <p>In de uitvoeringsverordening HVD staat het wat specifieker, namelijk dat het een machineleesbaar formaat dient te zijn dat in de Unie of internationaal erkend is. Ook moet het formaat beantwoorden aan de redelijke behoeften van hergebruikers (artikel 3 (1)).<br></p>
 <p>In de bijlage van de uitvoeringsverordening wordt bij alle thema’s, met uitzondering van subthema Binnenwateren (van thema Mobiliteit), ook vermeld dat het een open formaat moet zijn. Daarnaast worden in de bijlage bij enkele thema’s specifieke formaten als voorbeelden genoemd. Het is niet verplicht deze specifieke formaten te gebruiken, maar het wordt wel geadviseerd.<br></p>
-</section><section id="licenties"><h4 id="0A0CAE2E"><bdi class="secno">4.1.2 </bdi>Licenties</h4><p>Alle datasets worden beschikbaar gesteld onder de voorwaarden van een Creative Commons Public Domain Dedication (CC0) licentie of een Creative Commons BY 4.0-licentie of een gelijkwaardige of minder beperkende open licentie. Dit wordt vermeld in artikel 4, lid 3 van de uitvoeringsverordening. <br></p>
-</section></section><section id="metadata"><h3 id="650CD6EF"><bdi class="secno">4.2 </bdi>Metadata</h3><p>De Open Data richtlijn geeft aan dat dataproviders hun data beschikbaar stellen samen met hun metadata en dat de metadata zo veel mogelijk aan formele open standaarden dienen te voldoen (artikel 5, lid 1). <br></p>
+</section><section id="licenties"><div class="header-wrapper"><h4 id="0A0CAE2E"><bdi class="secno">4.1.2 </bdi>Licenties</h4><a class="self-link" href="#0A0CAE2E" aria-label="Permalink for Section 4.1.2"></a></div><p>Alle datasets worden beschikbaar gesteld onder de voorwaarden van een Creative Commons Public Domain Dedication (CC0) licentie of een Creative Commons BY 4.0-licentie of een gelijkwaardige of minder beperkende open licentie. Dit wordt vermeld in artikel 4, lid 3 van de uitvoeringsverordening. <br></p>
+</section></section><section id="metadata"><div class="header-wrapper"><h3 id="650CD6EF"><bdi class="secno">4.2 </bdi>Metadata</h3><a class="self-link" href="#650CD6EF" aria-label="Permalink for Section 4.2"></a></div><p>De Open Data richtlijn geeft aan dat dataproviders hun data beschikbaar stellen samen met hun metadata en dat de metadata zo veel mogelijk aan formele open standaarden dienen te voldoen (artikel 5, lid 1). <br></p>
 <p>In de uitvoeringsverordening zijn een aantal aanvullende vereisten voor de metadata beschreven:<br></p>
 <ul><li>De dataset is in de metadata aangeduid als ‘high value dataset’ (artikel 3, lid 5); </li>
 <li>De metadata zijn op internet beschikbaar volgens bestaande normen zoals één register of opendatacatalogus. (bijvoorbeeld NGR of data.overheid.nl) (artikel 5, lid 3a). </li>
@@ -295,18 +1567,18 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 <ul><li>Contactpunt voor vragen en kwesties in verband met de API; </li>
 <li>Een verwijzing naar de verplichte documentatie, zoals gebruiksvoorwaarden, kwaliteit van de service, API documentatie, documentatie van de datasets etc.  </li>
 </ul><p>Deze elementen zijn opgenomen in het metadata profiel <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/">DCAT-AP-HVD</a>. </p>
-<section id="metadata-standaarden"><h4 id="2E19E63B"><bdi class="secno">4.2.1 </bdi>Metadata standaarden</h4><p>In de uitvoeringsverordening HVD is aangegeven dat de metadata zo veel mogelijk aan formele open standaarden dient te voldoen en op internet beschikbaar moet worden gemaakt volgens bestaande normen. </p>
+<section id="metadata-standaarden"><div class="header-wrapper"><h4 id="2E19E63B"><bdi class="secno">4.2.1 </bdi>Metadata standaarden</h4><a class="self-link" href="#2E19E63B" aria-label="Permalink for Section 4.2.1"></a></div><p>In de uitvoeringsverordening HVD is aangegeven dat de metadata zo veel mogelijk aan formele open standaarden dient te voldoen en op internet beschikbaar moet worden gemaakt volgens bestaande normen. </p>
 <p>Voor het beschrijven van ruimtelijke data en dataservices wordt op dit moment het <a href="https://docs.geostandaarden.nl/md/mdprofiel-iso19115/" target="_blank">Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0</a> en het <a href="https://docs.geostandaarden.nl/md/mdprofiel-iso19119/" target="_blank">Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0</a> toegepast.<br></p>
 <p>Ten behoeve van de Europese INSPIRE regelgeving is ook een metadata profiel opgesteld. De vereisten uit het INSPIRE profiel zijn opgenomen in deze Nederlandse profielen zodat, door te voldoen aan het Nederlandse profiel, tevens aan de Europese INSPIRE vereisten voldaan kan worden.<br></p>
 <p>Beide profielen staan op de <a href="https://forumstandaardisatie.nl/open-standaarden/" target="_blank">Pas-toe-of-leg-uit-lijst</a>&nbsp;van het College Standaardisatie.<br></p>
 <p>Voor ruimtelijke data en dataservices die conform deze metadata profielen de datasets en services (API’s) beschrijven, kunnen hiermee voldoen aan vereisten rondom metadata uit de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138" target="_blank">Uitvoeringsverordening HVD</a>. Daarvoor is het wel noodzakelijk de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen, zie ook <a href="#409368F9">Beschrijven van de HVD specifieke metadata in ISO 19115</a>).<br></p>
 <p>De metadata kan voor andere domeinen conform andere bestaande normen (standaarden en profielen) beschikbaar worden gemaakt. Als er geen gangbare, domein specifieke metadata standaard is, kan de metadata aangemaakt worden conform DCAT-AP-NL.<br></p>
-</section><section id="hvd-metadata-publiceren"><h4 id="65FBDE9D"><bdi class="secno">4.2.2 </bdi>HVD metadata publiceren</h4><p>HVD metadata dient gepubliceerd te zijn op <a href="https://data.europa.eu/">data.europa.eu</a>. Data.europa.eu harvest daarvoor nationale portalen en transformeert de metadata als deze conform een andere standaard is vastgelegd naar DCAT-AP-HVD.</p>
+</section><section id="hvd-metadata-publiceren"><div class="header-wrapper"><h4 id="65FBDE9D"><bdi class="secno">4.2.2 </bdi>HVD metadata publiceren</h4><a class="self-link" href="#65FBDE9D" aria-label="Permalink for Section 4.2.2"></a></div><p>HVD metadata dient gepubliceerd te zijn op <a href="https://data.europa.eu/">data.europa.eu</a>. Data.europa.eu harvest daarvoor nationale portalen en transformeert de metadata als deze conform een andere standaard is vastgelegd naar DCAT-AP-HVD.</p>
 <p>Het applicatie profiel (<a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1" target="_blank">DCAT-AP</a>) is ontwikkeld op de internationale DCAT standaard, voor het uitwisselen van metadata tussen Europese dataportalen. De transformatie van geo- en INSPIRE-metadata conform de Nederlandse profielen op ISO 19115 en ISO 19119 naar DCAT wordt uitgevoerd op catalogus- of dataportaalniveau. Individuele metadatabeheerders hoeven deze transformatie niet zelf uit te voeren. Zij blijven wel verantwoordelijk voor het correct en volledig opnemen van de HVD-specifieke informatie in de bronmetadata.</p>
 <p>Voor het uitwisselen van de HVD specifieke metadata is een extensie op DCAT-AP gemaakt, <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a>, zodat daarmee ook aan de vereisten vanuit de uitvoeringsverordening voor hoogwaardige datasets kan worden voldaan.</p>
 <p>Er is voor het geo-domein op Europees niveau ook een applicatie profiel gemaakt; <a href="https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0/" target="_blank">geoDCAT-AP</a> waarmee het mogelijk wordt om de domein specifieke metadata, zoals de ISO 19115 metadata voor ruimtelijke data, te transformeren naar het generieke DCAT-AP met daarop domein specifieke extenties. Hiermee is echter niet de transformatie voor de specifieke voor HVD vereiste elementen meegenomen, daarvoor zal de extentie op DCAT-AP voor HVD aanvullend moeten worden toegepast. Ook voor andere domeinen zijn er Europese extenties, zoals voor statistiek, mobility en gezondheid.<br></p>
-</section><section id="dcat-ap-nl"><h4 id="6E5518C4"><bdi class="secno">4.2.3 </bdi>DCAT-AP-NL</h4><p>In Nederland is <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a> onderdeel van het Nederlands applicatie profiel op DCAT 3 <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/" target="_blank">DCAT-AP-NL</a>. Daarin zijn op basis van het Europese DCAT-AP, specifiekere afspraken gemaakt die beter aansluiten op de situatie in Nederland.<br>DCAT-AP-NL ondersteunt de uitwisseling van metadata tussen Nederlandse en Europese dataportalen. <br></p>
-</section><section id="beschrijven-van-de-hvd-specifieke-metadata-in-iso-19115-inspire"><h4 id="409368F9"><bdi class="secno">4.2.4 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19115 (INSPIRE)</h4><p>Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Dit geldt ook voor de zogenoemde "eenvoudige data service koppeling", waarbij aparte service metadata conform ISO 19119 niet noodzakelijk is. Het is wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19115 metadata-elementen opgenomen worden.<br>
+</section><section id="dcat-ap-nl"><div class="header-wrapper"><h4 id="6E5518C4"><bdi class="secno">4.2.3 </bdi>DCAT-AP-NL</h4><a class="self-link" href="#6E5518C4" aria-label="Permalink for Section 4.2.3"></a></div><p>In Nederland is <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a> onderdeel van het Nederlands applicatie profiel op DCAT 3 <a href="https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/" target="_blank">DCAT-AP-NL</a>. Daarin zijn op basis van het Europese DCAT-AP, specifiekere afspraken gemaakt die beter aansluiten op de situatie in Nederland.<br>DCAT-AP-NL ondersteunt de uitwisseling van metadata tussen Nederlandse en Europese dataportalen. <br></p>
+</section><section id="beschrijven-van-de-hvd-specifieke-metadata-in-iso-19115-inspire"><div class="header-wrapper"><h4 id="409368F9"><bdi class="secno">4.2.4 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19115 (INSPIRE)</h4><a class="self-link" href="#409368F9" aria-label="Permalink for Section 4.2.4"></a></div><p>Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Dit geldt ook voor de zogenoemde "eenvoudige data service koppeling", waarbij aparte service metadata conform ISO 19119 niet noodzakelijk is. Het is wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19115 metadata-elementen opgenomen worden.<br>
 <br></p>
 <p><b><i>De aanduiding 'high value dataset' en HVD thema</i></b></p>
 <p>Het opnemen van de aanduiding ‘high value dataset’ en het aangeven van het HVD thema en subthema in het metadata element trefwoord  moet daarvoor als volgt middels URI's worden opgenomen in de metadata; <br></p>
@@ -371,7 +1643,7 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 <br></p>
 <p><b><i>Overige metadata</i></b></p>
 <p>Als er voor de HVD data van verschillende generalisatieniveaus,  granulariteit, actualiseringsfrequentie en – termijnen, tijdreeksen en updatefrequentie wordt gevraagd te leveren, is het ook van belang deze specifieke informatie in de metadata op te nemen in de daarvoor aanwezige metadata elementen. Net als distributie formaat is dit relevante informatie, maar geen verplicht metadata element.</p>
-</section><section id="beschrijven-van-de-hvd-specifieke-metadata-in-iso-19119-inspire"><h4 id="409368F9a"><bdi class="secno">4.2.5 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19119 (INSPIRE)</h4><p>Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Het is dan wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19119 metadata-elementen opgenomen worden.<br>
+</section><section id="beschrijven-van-de-hvd-specifieke-metadata-in-iso-19119-inspire"><div class="header-wrapper"><h4 id="409368F9a"><bdi class="secno">4.2.5 </bdi>Beschrijven van de HVD specifieke metadata in ISO 19119 (INSPIRE)</h4><a class="self-link" href="#409368F9a" aria-label="Permalink for Section 4.2.5"></a></div><p>Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Het is dan wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/" target="_blank">DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19119 metadata-elementen opgenomen worden.<br>
 <br></p>
 <p><b><i>De aanduiding 'high value dataset'</i></b></p>
 <p>Het opnemen van de aanduiding ‘high value dataset’ en het aangeven van het HVD thema en subthema in het metadata element trefwoord  moet daarvoor als volgt middels URI's worden opgenomen in de metadata; <br></p>
@@ -433,7 +1705,7 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 <br></p>
 <p><b><i>Overige metadata</i></b></p>
 <p>Als er voor de HVD data van verschillende generalisatieniveaus,  granulariteit, actualiseringsfrequentie en – termijnen, tijdreeksen en updatefrequentie wordt gevraagd te leveren, is het ook van belang deze specifieke informatie in de metadata op te nemen in de daarvoor aanwezige metadata elementen. Net als distributie formaat is dit relevante informatie, maar geen verplicht metadata element.</p>
-</section></section><section id="beschikbaar-stellen"><h3 id="37E1B35B"><bdi class="secno">4.3 </bdi>Beschikbaar stellen</h3><section id="api"><h4 id="289E9E05"><bdi class="secno">4.3.1 </bdi>API</h4><p>Zowel in de Open Data richtlijn (artikel 5, lid 8) als in de uitvoeringsverordening (artikel 3, lid 1) staat dat de datasets die onder HVD vallen, via een Application Programming interface (API) beschikbaar gesteld moeten worden. Een API is in Open Data richtlijn gedefinieerd als "een set functies, procedures, definities en protocollen voor communicatie tussen machines en de naadloze uitwisseling van data." Er is geen technische verordening voor de functionaliteit en techniek voor API’s opgesteld. Er wordt dus geen ‘technische’ keuze of API stijl voor API’s voorgeschreven. Voor de thema’s Geospatiale data, Aardobservatie en milieu en Mobiliteit is aangegeven dat het gaat om een API “zoals direct access download services op basis van Richtlijn 2007/2/EG” (INSPIRE). De INSPIRE direct access download service implementatie maakt het mogelijk om slechts een deel van de dataset door eigen selecties te downloaden. INSPIRE dataproviders met HVD datasets kunnen de INSPIRE ‘network services’ op de volgende wijze inzetten voor de HVD: <br></p>
+</section></section><section id="beschikbaar-stellen"><div class="header-wrapper"><h3 id="37E1B35B"><bdi class="secno">4.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#37E1B35B" aria-label="Permalink for Section 4.3"></a></div><section id="api"><div class="header-wrapper"><h4 id="289E9E05"><bdi class="secno">4.3.1 </bdi>API</h4><a class="self-link" href="#289E9E05" aria-label="Permalink for Section 4.3.1"></a></div><p>Zowel in de Open Data richtlijn (artikel 5, lid 8) als in de uitvoeringsverordening (artikel 3, lid 1) staat dat de datasets die onder HVD vallen, via een Application Programming interface (API) beschikbaar gesteld moeten worden. Een API is in Open Data richtlijn gedefinieerd als "een set functies, procedures, definities en protocollen voor communicatie tussen machines en de naadloze uitwisseling van data." Er is geen technische verordening voor de functionaliteit en techniek voor API’s opgesteld. Er wordt dus geen ‘technische’ keuze of API stijl voor API’s voorgeschreven. Voor de thema’s Geospatiale data, Aardobservatie en milieu en Mobiliteit is aangegeven dat het gaat om een API “zoals direct access download services op basis van Richtlijn 2007/2/EG” (INSPIRE). De INSPIRE direct access download service implementatie maakt het mogelijk om slechts een deel van de dataset door eigen selecties te downloaden. INSPIRE dataproviders met HVD datasets kunnen de INSPIRE ‘network services’ op de volgende wijze inzetten voor de HVD: <br></p>
 <table style="width: 290pt;"><caption></caption>
 <colgroup><col id="col1" style="width: 76%;">
 <col id="col2" style="width: 24%;">
@@ -460,7 +1732,7 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 </tbody>
 </table><p>De internationale standaarden voor INSPIRE API's zijn door het OGC opgesteld. Deze eerste generatie OWS standaarden, zoals WFS, WCS en SOS, zijn gebaseerd op RPC en XML. Deze standaarden zijn nog steeds geldig en in gebruik, maar worden gaandeweg vervangen door de nieuwe generatie. Deze nieuwe generatie, de OGC API’s, zijn gebaseerd op algemene Web architectuur, i.e. REST. In de algemene Web architectuur wordt ook de <a href="https://docs.geostandaarden.nl/api/API-Strategie/" target="_blank">Nederlandse API strategie</a> van de overheid toegepast.<br></p>
 <p>Kortom, datasets ontsloten via INSPIRE ‘direct access download services’, kunnen eveneens als HVD API’s worden ingezet. Er zijn geen voorgeschreven technische implementatieregels vanuit ODD en HVD, maar wel een verwachting dat API’s  meegroeien met de redelijke wensen van hergebruikers. Om te voldoen aan de behoefte van hergebruikers is het advies om het gebruik van REST API’s conform de Nederlandse API strategie en conform de OGC API standaarden zoals STA en OGC API Features (INSPIRE Good Practises) te implementeren en stimuleren. Deze nieuwe generatie API's zijn voor een veel breder publiek toegankelijk voor hergebruik. Daarnaast is het advies om de brede Europese ontwikkelingen op het gebied van API implementatie te volgen en te zorgen dat de Nederlandse API belangen worden gewaarborgd.  </p>
-</section><section id="bulkdownload"><h4 id="420E7103"><bdi class="secno">4.3.2 </bdi>Bulkdownload</h4><p>Uitzonderingen daargelaten moeten veel van de datasets naast via een API ook als bulkdownload beschikbaar worden gesteld. Bulkdownload wordt in de uitvoeringsverordening gedefinieerd als: “een functie die het mogelijk maakt een volledige dataset in een of meer pakketten te downloaden.”<br></p>
+</section><section id="bulkdownload"><div class="header-wrapper"><h4 id="420E7103"><bdi class="secno">4.3.2 </bdi>Bulkdownload</h4><a class="self-link" href="#420E7103" aria-label="Permalink for Section 4.3.2"></a></div><p>Uitzonderingen daargelaten moeten veel van de datasets naast via een API ook als bulkdownload beschikbaar worden gesteld. Bulkdownload wordt in de uitvoeringsverordening gedefinieerd als: “een functie die het mogelijk maakt een volledige dataset in een of meer pakketten te downloaden.”<br></p>
 <p>INSPIRE dataproviders met HVD datasets kunnen de INSPIRE ‘network services’ op de volgende wijze inzetten voor de HVD: <br></p>
 <table style="width: 320pt;"><caption></caption>
 <colgroup><col id="col1a" style="width: 67%;">
@@ -488,74 +1760,74 @@ Aangezien hier een grotere inspanning werd verwacht voor de ontsluiting conform 
 </tr>
 </tbody>
 </table><p>Een service voldoet alleen aan de vereisten voor bulkdownload als deze het downloaden van de volledige dataset in één of meer pakketten mogelijk maakt.</p>
-</section><section id="overige-documentatie"><h4 id="41325C33"><bdi class="secno">4.3.3 </bdi>Overige documentatie</h4><p>In de uitvoeringsverordening is beschreven dat ten behoeve van hergebruik verschillende documentatie beschikbaar gesteld dient te worden.<br></p>
+</section><section id="overige-documentatie"><div class="header-wrapper"><h4 id="41325C33"><bdi class="secno">4.3.3 </bdi>Overige documentatie</h4><a class="self-link" href="#41325C33" aria-label="Permalink for Section 4.3.3"></a></div><p>In de uitvoeringsverordening is beschreven dat ten behoeve van hergebruik verschillende documentatie beschikbaar gesteld dient te worden.<br></p>
 <ul><li>Naast de API zelf moeten de gebruiksvoorwaarden van de API worden vastgesteld en worden gepubliceerd in een open, voor de mens en machineleesbaar formaat (artikel 3, lid 2).</li>
 <li><span style="color: #000000;">De criteria inzake de kwaliteit van de dienstverlening moet eveneens worden vastgesteld en gepubliceerd. Het betreft hier de prestaties, de capaciteit en de beschikbaarheid van de services (</span>artikel 3, lid 2)<span style="color: #000000;">. </span></li>
 <li>Tenslotte wordt ook de API documentatie gepubliceerd in een open, voor de mens en machineleesbaar formaat dat in de Unie of internationaal erkend is (artikel 3, lid 3).</li>
-</ul></section><section id="contactpunt"><h4 id="14E940CF"><bdi class="secno">4.3.4 </bdi>Contactpunt</h4><p>Alle dataproviders die over high value datasets beschikken, wijzen een contactpunt aan voor vragen en kwesties in verband met de API. Dit heeft als doel de beschikbaarheid en het onderhoud van de API te waarborgen en draagt uiteindelijk bij aan de vlotte en doeltreffende publicatie van de datasets (uitvoeringsverordening artikel 3, lid 4). Het advies is hiervoor een helpdesk-punt te gebruiken.</p>
+</ul></section><section id="contactpunt"><div class="header-wrapper"><h4 id="14E940CF"><bdi class="secno">4.3.4 </bdi>Contactpunt</h4><a class="self-link" href="#14E940CF" aria-label="Permalink for Section 4.3.4"></a></div><p>Alle dataproviders die over high value datasets beschikken, wijzen een contactpunt aan voor vragen en kwesties in verband met de API. Dit heeft als doel de beschikbaarheid en het onderhoud van de API te waarborgen en draagt uiteindelijk bij aan de vlotte en doeltreffende publicatie van de datasets (uitvoeringsverordening artikel 3, lid 4). Het advies is hiervoor een helpdesk-punt te gebruiken.</p>
 </section></section></section>
-  <section id="vereisten-thema-geospatiale-data"><h2 id="7BE46384"><bdi class="secno">5. </bdi>Vereisten thema Geospatiale data</h2><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Geospatiale data een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd waarbij ze zijn onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen.<br></p>
-<section id="data-0"><h3 id="1128D4E8"><bdi class="secno">5.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringsverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets.  Een aantal van deze datasets vallen ook onder INSPIRE thema’s. Bij andere datasets wordt verwezen naar data die is gedefinieerd in de Verordening inzake gemeenschappelijk landbouwbeleid. Bij dit thema gelden specificaties over generalisatieniveaus, de geografische dekking, sleutelkenmerken, actualiteit en vertrouwelijkheid van persoonsgegevens.<br></p>
+  <section id="vereisten-thema-geospatiale-data"><div class="header-wrapper"><h2 id="7BE46384"><bdi class="secno">5. </bdi>Vereisten thema Geospatiale data</h2><a class="self-link" href="#7BE46384" aria-label="Permalink for Section 5."></a></div><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Geospatiale data een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd waarbij ze zijn onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen.<br></p>
+<section id="data-0"><div class="header-wrapper"><h3 id="1128D4E8"><bdi class="secno">5.1 </bdi>Data</h3><a class="self-link" href="#1128D4E8" aria-label="Permalink for Section 5.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringsverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets.  Een aantal van deze datasets vallen ook onder INSPIRE thema’s. Bij andere datasets wordt verwezen naar data die is gedefinieerd in de Verordening inzake gemeenschappelijk landbouwbeleid. Bij dit thema gelden specificaties over generalisatieniveaus, de geografische dekking, sleutelkenmerken, actualiteit en vertrouwelijkheid van persoonsgegevens.<br></p>
 <p>De datasets van dit thema dienen een formaat te hebben zoals beschreven bij Algemene vereisten HVD. Aanvullend geldt dat het formaat openbaar gedocumenteerd is.<br></p>
-</section><section id="metadata-0"><h3 id="3C8F1C2E"><bdi class="secno">5.2 </bdi>Metadata</h3><p>De metadata waarmee de datasets worden beschreven die ook onder INSPIRE vallen, bevatten ten minste de metagegevenselementen zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a>.<br></p>
-</section><section id="beschikbaar-stellen-0"><h3 id="3EEAEDCB"><bdi class="secno">5.3 </bdi>Beschikbaar stellen</h3><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
+</section><section id="metadata-0"><div class="header-wrapper"><h3 id="3C8F1C2E"><bdi class="secno">5.2 </bdi>Metadata</h3><a class="self-link" href="#3C8F1C2E" aria-label="Permalink for Section 5.2"></a></div><p>De metadata waarmee de datasets worden beschreven die ook onder INSPIRE vallen, bevatten ten minste de metagegevenselementen zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a>.<br></p>
+</section><section id="beschikbaar-stellen-0"><div class="header-wrapper"><h3 id="3EEAEDCB"><bdi class="secno">5.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#3EEAEDCB" aria-label="Permalink for Section 5.3"></a></div><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
 <p>Bij de datasets betreffende referentie- en landbouwpercelen dient rekening gehouden te worden met de lopende uitvoering van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32007L0002" target="_blank">Richtlijn 2007/2/EG</a> en met de verplichting van artikel 67, leden 3 en 5, van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32021R2116" target="_blank">Verordening (EU) 2021/2116</a>.</p>
 </section></section>
-  <section id="vereisten-thema-aardobservatie-en-milieu"><h2 id="5C0050A5"><bdi class="secno">6. </bdi>Vereisten thema Aardobservatie en milieu</h2><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank"> bijlage van de uitvoeringsverordening</a> worden de INSPIRE thema’s benoemd die onder het thema Aardobservatie en milieu van HVD vallen. Het betreft datasets van 19 verschillende INSPIRE thema’s. Daarnaast vallen datasets die zijn geproduceerd of gegenereerd in het kader van een dertigtal milieurichtlijnen onder dit HVD thema.<br></p>
+  <section id="vereisten-thema-aardobservatie-en-milieu"><div class="header-wrapper"><h2 id="5C0050A5"><bdi class="secno">6. </bdi>Vereisten thema Aardobservatie en milieu</h2><a class="self-link" href="#5C0050A5" aria-label="Permalink for Section 6."></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank"> bijlage van de uitvoeringsverordening</a> worden de INSPIRE thema’s benoemd die onder het thema Aardobservatie en milieu van HVD vallen. Het betreft datasets van 19 verschillende INSPIRE thema’s. Daarnaast vallen datasets die zijn geproduceerd of gegenereerd in het kader van een dertigtal milieurichtlijnen onder dit HVD thema.<br></p>
 <p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Aardobservatie en milieu een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd waarbij ze zijn onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen.<br></p>
-<section id="data-1"><h3 id="382BA63C"><bdi class="secno">6.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets. Bij dit thema gelden specificaties over historische datasets en generalisatieniveaus. <br></p>
+<section id="data-1"><div class="header-wrapper"><h3 id="382BA63C"><bdi class="secno">6.1 </bdi>Data</h3><a class="self-link" href="#382BA63C" aria-label="Permalink for Section 6.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets. Bij dit thema gelden specificaties over historische datasets en generalisatieniveaus. <br></p>
 <p>De datasets van dit thema dienen een formaat te hebben zoals beschreven bij <a href="#120E3368">Algemene vereisten HVD</a>. Aanvullend geldt dat het formaat openbaar gedocumenteerd is.<br></p>
 <p>De datasets moeten gebruik maken van, in de Unie of internationaal erkende en openbaar gedocumenteerde gecontroleerde woordenlijsten en taxonomieën, voor zover deze beschikbaar zijn.<br></p>
-</section><section id="metadata-1"><h3 id="3022960A"><bdi class="secno">6.2 </bdi>Metadata</h3><p>De metadata waarmee de datasets worden beschreven die onder INSPIRE vallen, bevatten ten minste de metagegevenselementen zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a><br></p>
-</section><section id="beschikbaar-stellen-1"><h3 id="6C6CD0B6"><bdi class="secno">6.3 </bdi>Beschikbaar stellen</h3><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload, behalve de historische versies van datasets onder dit thema. Daarvoor geldt dat ze via API’s <i>of</i> via bulkdownload beschikbaar worden gesteld.</p>
+</section><section id="metadata-1"><div class="header-wrapper"><h3 id="3022960A"><bdi class="secno">6.2 </bdi>Metadata</h3><a class="self-link" href="#3022960A" aria-label="Permalink for Section 6.2"></a></div><p>De metadata waarmee de datasets worden beschreven die onder INSPIRE vallen, bevatten ten minste de metagegevenselementen zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a><br></p>
+</section><section id="beschikbaar-stellen-1"><div class="header-wrapper"><h3 id="6C6CD0B6"><bdi class="secno">6.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#6C6CD0B6" aria-label="Permalink for Section 6.3"></a></div><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload, behalve de historische versies van datasets onder dit thema. Daarvoor geldt dat ze via API’s <i>of</i> via bulkdownload beschikbaar worden gesteld.</p>
 <p>De volledige documentatie van de datasets onder dit thema moet online gepubliceerd worden en openbaar toegankelijk zijn. Hierin wordt tenminste de gegevensstructuur en -semantiek beschreven.<br></p>
 </section></section>
-  <section id="vereisten-thema-meteorologische-data"><h2 id="5B36A649"><bdi class="secno">7. </bdi>Vereisten thema Meteorologische data</h2><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Meteorologische data een aantal aanvullende technische vereisten. Deze aanvullende vereisten zijn hieronder benoemd, onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen.<br></p>
-<section id="data-2"><h3 id="35D6B842"><bdi class="secno">7.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets. Daar staan ook de specificaties van de datasets uitgeschreven. Bij dit thema gelden specificaties over sleutelkenmerken, granulariteit en actualiseringsfrequentie en –termijnen.<br></p>
+  <section id="vereisten-thema-meteorologische-data"><div class="header-wrapper"><h2 id="5B36A649"><bdi class="secno">7. </bdi>Vereisten thema Meteorologische data</h2><a class="self-link" href="#5B36A649" aria-label="Permalink for Section 7."></a></div><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Meteorologische data een aantal aanvullende technische vereisten. Deze aanvullende vereisten zijn hieronder benoemd, onderverdeeld in vereisten voor de data, vereisten voor de metadata en vereisten voor het beschikbaar stellen.<br></p>
+<section id="data-2"><div class="header-wrapper"><h3 id="35D6B842"><bdi class="secno">7.1 </bdi>Data</h3><a class="self-link" href="#35D6B842" aria-label="Permalink for Section 7.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets het betreft en de specificaties van de datasets. Daar staan ook de specificaties van de datasets uitgeschreven. Bij dit thema gelden specificaties over sleutelkenmerken, granulariteit en actualiseringsfrequentie en –termijnen.<br></p>
 <p>De datasets die onder dit thema vallen dienen een formaat te hebben zoals beschreven bij <a href="#120E3368">Algemene vereisten HVD</a> of een formaat zoals gespecificeerd in de tabel in de bijlage bij de uitvoeringsverordening.<br></p>
-</section><section id="metadata-2"><h3 id="156F18BD"><bdi class="secno">7.2 </bdi>Metadata</h3><p>De metadata die de datasets van dit thema beschrijven moet volledig zijn en op internet beschikbaar zijn in een open, algemeen gebruikt machineleesbaar formaat.<br></p>
-</section><section id="beschikbaar-stellen-2"><h3 id="046BBC26"><bdi class="secno">7.3 </bdi>Beschikbaar stellen</h3><p>De datasets moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload. Met uitzondering van de dataset “Gegevens van het NWP-model” (gegevens uit modellen inzake numerieke weersverwachting), die alleen via API’s beschikbaar wordt gesteld.<br></p>
+</section><section id="metadata-2"><div class="header-wrapper"><h3 id="156F18BD"><bdi class="secno">7.2 </bdi>Metadata</h3><a class="self-link" href="#156F18BD" aria-label="Permalink for Section 7.2"></a></div><p>De metadata die de datasets van dit thema beschrijven moet volledig zijn en op internet beschikbaar zijn in een open, algemeen gebruikt machineleesbaar formaat.<br></p>
+</section><section id="beschikbaar-stellen-2"><div class="header-wrapper"><h3 id="046BBC26"><bdi class="secno">7.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#046BBC26" aria-label="Permalink for Section 7.3"></a></div><p>De datasets moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload. Met uitzondering van de dataset “Gegevens van het NWP-model” (gegevens uit modellen inzake numerieke weersverwachting), die alleen via API’s beschikbaar wordt gesteld.<br></p>
 <p>De volledige documentatie van de datasets onder dit thema moet online gepubliceerd worden en openbaar toegankelijk zijn. Hierin wordt tenminste de gegevensstructuur en -semantiek beschreven.</p>
 </section></section>
-  <section id="vereisten-thema-statistiek"><h2 id="457E4791"><bdi class="secno">8. </bdi>Vereisten thema Statistiek</h2><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Statistiek een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
-<section id="data-3"><h3 id="15102A3E"><bdi class="secno">8.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en staan de specificaties van de datasets gespecifieerd. Bij dit thema gelden specificaties over tijdreeksen, updatefrequentie, uitsplitsingen en sleutelkenmerken.<br></p>
+  <section id="vereisten-thema-statistiek"><div class="header-wrapper"><h2 id="457E4791"><bdi class="secno">8. </bdi>Vereisten thema Statistiek</h2><a class="self-link" href="#457E4791" aria-label="Permalink for Section 8."></a></div><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Statistiek een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
+<section id="data-3"><div class="header-wrapper"><h3 id="15102A3E"><bdi class="secno">8.1 </bdi>Data</h3><a class="self-link" href="#15102A3E" aria-label="Permalink for Section 8.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en staan de specificaties van de datasets gespecifieerd. Bij dit thema gelden specificaties over tijdreeksen, updatefrequentie, uitsplitsingen en sleutelkenmerken.<br></p>
 <p>De datasets onder dit thema hebben een CSV, XML (SDMX) of JSON formaat. Ook een ander formaat zoals beschreven bij <a href="#120E3368">Algemene vereisten HVD</a> dat daarnaast openbaar gedocumenteerd is, is toegestaan.<br></p>
 <p>De datasets dienen gebruik te maken van in de Unie of internationaal erkende en openbaar gedocumenteerde gecontroleerde woordenlijsten en taxonomieën, voor zover beschikbaar.<br></p>
-</section><section id="metadata-3"><h3 id="283153A2"><bdi class="secno">8.2 </bdi>Metadata</h3><p>De metadata waarin de datasets zijn beschreven, is beschikbaar in een goed uitgewerkt gestructureerd bestand met ten minste een beschrijving van de statistische gegevens, de statistische concepten, de methoden en bevat informatie over de gegevenskwaliteit.<br></p>
-</section><section id="beschikbaar-stellen-3"><h3 id="07622FCB"><bdi class="secno">8.3 </bdi>Beschikbaar stellen</h3><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
+</section><section id="metadata-3"><div class="header-wrapper"><h3 id="283153A2"><bdi class="secno">8.2 </bdi>Metadata</h3><a class="self-link" href="#283153A2" aria-label="Permalink for Section 8.2"></a></div><p>De metadata waarin de datasets zijn beschreven, is beschikbaar in een goed uitgewerkt gestructureerd bestand met ten minste een beschrijving van de statistische gegevens, de statistische concepten, de methoden en bevat informatie over de gegevenskwaliteit.<br></p>
+</section><section id="beschikbaar-stellen-3"><div class="header-wrapper"><h3 id="07622FCB"><bdi class="secno">8.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#07622FCB" aria-label="Permalink for Section 8.3"></a></div><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
 <p>De volledige documentatie van de datasets onder dit thema moet online gepubliceerd worden en openbaar toegankelijk zijn. Hierin wordt tenminste de gegevensstructuur en -semantiek beschreven.</p>
 </section></section>
-  <section id="vereisten-thema-bedrijven-en-eigendom-van-bedrijven"><h2 id="338F707A"><bdi class="secno">9. </bdi>Vereisten thema Bedrijven en eigendom van bedrijven</h2><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Bedrijven en eigendom van bedrijven een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
-<section id="data-4"><h3 id="09E5F961"><bdi class="secno">9.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en staan de specificaties van de datasets benoemd. Bij dit thema gelden specificaties over actualisering en sleutelkenmerken.<br></p>
+  <section id="vereisten-thema-bedrijven-en-eigendom-van-bedrijven"><div class="header-wrapper"><h2 id="338F707A"><bdi class="secno">9. </bdi>Vereisten thema Bedrijven en eigendom van bedrijven</h2><a class="self-link" href="#338F707A" aria-label="Permalink for Section 9."></a></div><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Bedrijven en eigendom van bedrijven een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
+<section id="data-4"><div class="header-wrapper"><h3 id="09E5F961"><bdi class="secno">9.1 </bdi>Data</h3><a class="self-link" href="#09E5F961" aria-label="Permalink for Section 9.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en staan de specificaties van de datasets benoemd. Bij dit thema gelden specificaties over actualisering en sleutelkenmerken.<br></p>
 <p>De datasets worden beschikbaar gesteld onder de, bij <a href="#0A0CAE2E">Algemene vereisten HVD</a> genoemde licentie, in voorkomend geval met aanvullende voorwaarden voor het hergebruik van persoonsgegevens.<br></p>
 <p>De datasets hebben een formaat zoals beschreven bij <a href="#120E3368">Algemene vereisten HVD</a> met daarnaast de specificaties:&nbsp;<br></p>
 <ul><li>XHTML formaat voor documenten die binnen het toepassingsgebied van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32018R0815" target="_blank">Gedelegeerde Verordening (EU) 2018/815</a> van de Commissie vallen;</li>
 <li>In andere formaten indien en voor zover voorgeschreven bij het toepasselijke Unierecht;</li>
 <li>Machineleesbaarheid is niet vereist voor gegevens die worden bewaard in niet-machineleesbare formaten (bijvoorbeeld gescande bedrijfsdocumenten) of voor ongestructureerde/niet machineleesbare gegevensvelden die deel uitmaken van machineleesbare documenten.</li>
 </ul><p>De datasets dienen gebruik te maken van in de Unie of internationaal erkende en openbaar gedocumenteerde gecontroleerde woordenlijsten en taxonomieën, voor zover beschikbaar (zoals de Core Business Vocabulary).</p>
-</section><section id="metadata-4"><h3 id="569CAE7E"><bdi class="secno">9.2 </bdi>Metadata</h3><p>In onderstaande twee gevallen gelden aanvullende vereisten ten aanzien van de volledige metadata die de datasets beschrijven.<br></p>
+</section><section id="metadata-4"><div class="header-wrapper"><h3 id="569CAE7E"><bdi class="secno">9.2 </bdi>Metadata</h3><a class="self-link" href="#569CAE7E" aria-label="Permalink for Section 9.2"></a></div><p>In onderstaande twee gevallen gelden aanvullende vereisten ten aanzien van de volledige metadata die de datasets beschrijven.<br></p>
 <ul><li>Voor documenten die binnen het toepassingsgebied van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32016R1437" target="_blank">Gedelegeerde Verordening (EU) 2016/1437</a> vallen, geldt dat de in die verordening gespecificeerde metagegevens opgenomen moeten worden, indien van toepassing.</li>
 <li>Voor andere documenten geldt dat de metagegevens opgenomen moeten worden die zijn voorgeschreven bij het toepasselijke EU-recht, indien van toepassing. </li>
-</ul></section><section id="beschikbaar-stellen-4"><h3 id="53DEF0B6"><bdi class="secno">9.3 </bdi>Beschikbaar stellen</h3><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
+</ul></section><section id="beschikbaar-stellen-4"><div class="header-wrapper"><h3 id="53DEF0B6"><bdi class="secno">9.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#53DEF0B6" aria-label="Permalink for Section 9.3"></a></div><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
 <p>De volledige documentatie van de datasets onder dit thema moet online gepubliceerd worden en openbaar toegankelijk zijn. Hierin wordt tenminste de gegevensstructuur en -semantiek beschreven.</p>
 </section></section>
-  <section id="vereisten-thema-mobiliteit"><h2 id="3855C198"><bdi class="secno">10. </bdi>Vereisten thema Mobiliteit</h2><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Mobiliteit een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
-<section id="data-5"><h3 id="2AC56743"><bdi class="secno">10.1 </bdi>Data</h3><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en worden de specificaties van de datasets opgesomd. Bij dit thema gelden specificaties over actualiseringsfrequentie en –termijn, generalisatieniveaus (bij vervoersnetwerken) en granulariteit en sleutelkenmerken (bij binnenwateren).<br></p>
+  <section id="vereisten-thema-mobiliteit"><div class="header-wrapper"><h2 id="3855C198"><bdi class="secno">10. </bdi>Vereisten thema Mobiliteit</h2><a class="self-link" href="#3855C198" aria-label="Permalink for Section 10."></a></div><p>Naast de algemeen geldende vereisten die benoemd zijn in het hoofdstuk <a href="#207C051B">Algemene vereisten HVD</a>, gelden voor het thema Mobiliteit een aantal aanvullende technische vereisten. In sommige gevallen geldt een aanscherping van een algemeen geldende vereiste. Deze aanvullende en aangescherpte vereisten zijn hieronder benoemd.<br></p>
+<section id="data-5"><div class="header-wrapper"><h3 id="2AC56743"><bdi class="secno">10.1 </bdi>Data</h3><a class="self-link" href="#2AC56743" aria-label="Permalink for Section 10.1"></a></div><p>In de <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138#d1e32-48-1" target="_blank">bijlage van de uitvoeringverordening</a> staat vermeld welke datasets onder dit thema vallen en worden de specificaties van de datasets opgesomd. Bij dit thema gelden specificaties over actualiseringsfrequentie en –termijn, generalisatieniveaus (bij vervoersnetwerken) en granulariteit en sleutelkenmerken (bij binnenwateren).<br></p>
 <p>Voor datasets over vervoersnetwerken geldt dat de datasets gebruik moeten maken van in de Unie of internationaal erkende en openbaar gedocumenteerde gecontroleerde woordenlijsten en taxonomieën, voor zover beschikbaar.<br></p>
 <p>Voor datasets over binnenwateren geldt, in afwijking van wat staat beschreven bij Algemene vereisten HVD, dat de datasets een formaat moeten hebben zoals is gedefinieerd in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32005L0044" target="_blank">Richtlijn 2005/44/EG.</a><br></p>
-</section><section id="metadata-5"><h3 id="72173374"><bdi class="secno">10.2 </bdi>Metadata</h3><p>Voor datasets over vervoersnetwerken geldt dat de metadata ten minste de metagegevenselementen moet bevatten zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a>.<br></p>
+</section><section id="metadata-5"><div class="header-wrapper"><h3 id="72173374"><bdi class="secno">10.2 </bdi>Metadata</h3><a class="self-link" href="#72173374" aria-label="Permalink for Section 10.2"></a></div><p>Voor datasets over vervoersnetwerken geldt dat de metadata ten minste de metagegevenselementen moet bevatten zoals uiteengezet in <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32008R1205" target="_blank">Verordening (EG) nr. 1205/2008</a>.<br></p>
 <p>Voor datasets over binnenwateren geldt dat de metadata volledig en op internet beschikbaar moet zijn, in een open en machineleesbaar formaat dat in de Unie of internationaal erkend is.<br></p>
-</section><section id="beschikbaar-stellen-5"><h3 id="7F1DD93B"><bdi class="secno">10.3 </bdi>Beschikbaar stellen</h3><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
+</section><section id="beschikbaar-stellen-5"><div class="header-wrapper"><h3 id="7F1DD93B"><bdi class="secno">10.3 </bdi>Beschikbaar stellen</h3><a class="self-link" href="#7F1DD93B" aria-label="Permalink for Section 10.3"></a></div><p>De datasets die onder dit thema vallen moeten, naast via API’s, ook beschikbaar worden gesteld middels bulkdownload.<br></p>
 <p>Voor datasets over vervoersnetwerken geldt dat de online documentatie van de datasets volledig en openbaar toegankelijk moet zijn. Hierin moet ten minste de gegevensstructuur en -semantiek worden beschreven.</p>
 <p>Voor datasets over binnenwateren geldt dat de documentatie van de dataset in overeenstemming moet zijn met <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32005L0044" target="_blank">Richtlijn 2005/44/EG</a> en de uitvoeringsmaatregelen en -normen op basis van diezelfde Richtlijn 2005/44/EG.</p>
 </section></section>
-  <section id="rapportage"><h2 id="04CFC1BA"><bdi class="secno">11. </bdi>Rapportage</h2><p>Op grond van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32023R0138">artikel 5 van de HVD-uitvoeringsverordening (EU) 2023/138</a> rapporteren de EU-lidstaten iedere twee jaar over de uitvoering ervan. De eerste rapportage vond plaats in februari 2025. De volgende rapportage dient voor 9 februari 2027 bij de Europese commissie ingediend te zijn.
+  <section id="rapportage"><div class="header-wrapper"><h2 id="04CFC1BA"><bdi class="secno">11. </bdi>Rapportage</h2><a class="self-link" href="#04CFC1BA" aria-label="Permalink for Section 11."></a></div><p>Op grond van <a href="https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32023R0138">artikel 5 van de HVD-uitvoeringsverordening (EU) 2023/138</a> rapporteren de EU-lidstaten iedere twee jaar over de uitvoering ervan. De eerste rapportage vond plaats in februari 2025. De volgende rapportage dient voor 9 februari 2027 bij de Europese commissie ingediend te zijn.
 Op Europees niveau wordt gewerkt aan een meer geautomatiseerde rapportage op basis van metadata die via het Europese dataportaal wordt verzameld. Daarvoor wordt gebruik gemaakt van de <a href="https://data.europa.eu/apps/hvd-reporting-tool/index.html">HVD Reporting Tool</a>.
 Alleen metadata conform <a href="https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/">DCAT-AP HVD 3.0.1</a> wordt in de rapportage opgenomen. 
 Metadata beschrijvingen die daar niet aan voldoen, ontbreken in de geautomatiseerde rapportage. </p>
 <p>Dataproviders zijn verantwoordelijk voor het beschikbaar houden van hun datasets en de bijbehorende voorzieningen. Het is daarom belangrijk om periodiek met behulp van de <a href="https://data.europa.eu/apps/hvd-reporting-tool/index.html">HVD Reporting Tool</a> te controleren of de metadata (nog) voldoet aan de HVD vereisten en de data via API's, services en download diensten (nog) te benaderen is.</p>
 </section>
-  <section id="checklist"><h2 id="2831FFFB"><bdi class="secno">12. </bdi>Checklist</h2><p>Hieronder staat een korte checklist van alle stappen die een dataprovider dient te doorlopen om een dataset inclusief services en documentatie te publiceren conform HVD vereisten.<br>
+  <section id="checklist"><div class="header-wrapper"><h2 id="2831FFFB"><bdi class="secno">12. </bdi>Checklist</h2><a class="self-link" href="#2831FFFB" aria-label="Permalink for Section 12."></a></div><p>Hieronder staat een korte checklist van alle stappen die een dataprovider dient te doorlopen om een dataset inclusief services en documentatie te publiceren conform HVD vereisten.<br>
 <br></p>
 <ol>
 <li>Zorg dat de dataset voldoet aan de vereisten die worden gesteld aan de data zelf:
@@ -581,7 +1853,7 @@ Metadata beschrijvingen die daar niet aan voldoen, ontbreken in de geautomatisee
 </ol>
 </li>
 </ol></section>
-  <section id="bijlage"><h2 id="757F4DEB"><bdi class="secno">13. </bdi>Bijlage</h2><p><img src="media/Screenshot_Milieurichtlijnen1.png" alt="Lijst met milieurichtlijnen zoals in de bijlage van de uitvoeringsverordening HVD is opgenomen" style="width: 100%;">
+  <section id="bijlage"><div class="header-wrapper"><h2 id="757F4DEB"><bdi class="secno">13. </bdi>Bijlage</h2><a class="self-link" href="#757F4DEB" aria-label="Permalink for Section 13."></a></div><p><img src="media/Screenshot_Milieurichtlijnen1.png" alt="Lijst met milieurichtlijnen zoals in de bijlage van de uitvoeringsverordening HVD is opgenomen" style="width: 100%;">
 <img src="media/Screenshot_Milieurichtlijnen2.png" alt="Lijst met milieurichtlijnen zoals in de bijlage van de uitvoeringsverordening HVD is opgenomen" style="width: 100%;">
 <img src="media/Screenshot_Milieurichtlijnen3.png" alt="Lijst met milieurichtlijnen zoals in de bijlage van de uitvoeringsverordening HVD is opgenomen" style="width: 100%;">
 <img src="media/Screenshot_Milieurichtlijnen4.png" alt="Lijst met milieurichtlijnen zoals in de bijlage van de uitvoeringsverordening HVD is opgenomen" style="width: 100%;">
@@ -835,4 +2107,4 @@ function hidePanel(panel) {
   panel.hidden = true;
   panel.classList.remove("docked");
 }
-})()</script><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
+})()</script><div class="sidelabel">Geonovum Handreiking - Levend document</div><script src="https://gitdocumentatie.logius.nl/publicatie/respec/fixup.js"></script></body></html>
