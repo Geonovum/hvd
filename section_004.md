@@ -30,11 +30,11 @@ In de paragraaf Beschikbaar stellen – Overige documentatie is te lezen dat er 
 <li>Een verwijzing naar de verplichte documentatie, zoals gebruiksvoorwaarden, kwaliteit van de service, API documentatie, documentatie van de datasets etc.  </li>
 </ul>
 
-Deze elementen zijn ook opgenomen in [DCAT-AP-HVD](https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/). 
+Deze elementen zijn opgenomen in het metadata profiel [DCAT-AP-HVD](https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/). 
 
 ### Metadata standaarden {#2E19E63B}
 
-De metadata dient zo veel mogelijk aan formele open standaarden te voldoen en op internet beschikbaar worden gemaakt volgens bestaande normen. 
+In de uitvoeringsverordening HVD is aangegeven dat de metadata zo veel mogelijk aan formele open standaarden dient te voldoen en op internet beschikbaar moet worden gemaakt volgens bestaande normen. 
 
 Voor het beschrijven van ruimtelijke data en dataservices wordt op dit moment het <a href='https://docs.geostandaarden.nl/md/mdprofiel-iso19115/' target='_blank'>Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0</a> en het <a href='https://docs.geostandaarden.nl/md/mdprofiel-iso19119/' target='_blank'>Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0</a> toegepast.<br/>
 
@@ -59,21 +59,21 @@ Er is voor het geo-domein op Europees niveau ook een applicatie profiel gemaakt;
 
 ### DCAT-AP-NL {#6E5518C4}
 
-In het Nederlands applicatie profiel op DCAT 3 <a href='https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/' target='_blank'>DCAT-AP-NL</a> wordt op basis van het Europese DCAT-AP, specifiekere afspraken gemaakt die beter aansluiten op de situatie in Nederland. De extentie voor HVD is onderdeel van dit profiel, geoDCAT echter niet. 
-DCAT-AP-NL ondersteunt de uitwisseling van metadata tussen Nederlandse dataportalen en de aansluiting op het Europese DCAT-AP. In een aantal domeinen en bijbehorende portalen wordt DCAT als standaard gebruikt om de metadata in vast te leggen. Daar kan het Nederlandse profiel ook gebruikt gaan worden zodat de metadata die wordt vastgelegd beter aansluit bij de Nederlandse wensen en eisen op dit gebied.<br/>
+In Nederland is <a href='https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/' target='_blank'>DCAT-AP-HVD</a> onderdeel van het Nederlands applicatie profiel op DCAT 3 <a href='https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/' target='_blank'>DCAT-AP-NL</a>. Daarin zijn op basis van het Europese DCAT-AP, specifiekere afspraken gemaakt die beter aansluiten op de situatie in Nederland.  
+DCAT-AP-NL ondersteunt de uitwisseling van metadata tussen Nederlandse en Europese dataportalen. <br/>
 
 ### Beschrijven van de HVD specifieke metadata in ISO 19115 (INSPIRE) {#409368F9}
 
-Ruimtelijke data waarvan de metadata wordt beschreven conform het Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0 kunnen hiermee voldoen aan vereisten rondom metadata uit de Uitvoeringsverordening HVD. Dit geldt ook voor de zogenoemde "eenvoudige data service koppeling", waarbij aparte service metadata conform ISO 19119 niet noodzakelijk is. Het is wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’ en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href='https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/' target='_blank'>DCAT-AP-HVD</a>. Dit kan in bestaande ISO 19115 etadata-elementen opgenomen worden.<br/>
+Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19115 voor geografie versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Dit geldt ook voor de zogenoemde "eenvoudige data service koppeling", waarbij aparte service metadata conform ISO 19119 niet noodzakelijk is. Het is wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href='https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/' target='_blank'>DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19115 metadata-elementen opgenomen worden.<br/>
 <br/>
 
-<B><I>De aanduiding 'high value dataset'</i></B>
+<B><I>De aanduiding 'high value dataset' en HVD thema</i></B>
 
 Het opnemen van de aanduiding ‘high value dataset’ en het aangeven van het HVD thema en subthema in het metadata element trefwoord  moet daarvoor als volgt middels URI's worden opgenomen in de metadata; <br/>
 
 Voor de aanduiding ‘high value dataset' moet daarvoor de ELI `http://data.europa.eu/eli/reg_impl/2023/138/oj` opgenomen worden.<br/>
 
-Het trefwoord voor het HVD-thema en subthema moet een waarde zijn uit <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category" target="_blank">High-value dataset categories</a>. Gebruik de meest specifieke toepasselijke HVD-categorie. Als meerdere categorieën van toepassing zijn, moeten deze afzonderlijk worden opgenomen. De verwijzing naar de categorieën en de bijbehorende waardelijst moet via de betreffende URI's in de metadata worden opgenomen.
+Het trefwoord voor het HVD-thema en subthema moet een waarde zijn uit <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category" target="_blank">High-value dataset categories</a>. Gebruik de meest specifieke HVD-categorie. Als meerdere categorieën van toepassing zijn, moeten deze afzonderlijk worden opgenomen. De verwijzing naar de categorieën en de bijbehorende waardelijst moet via de betreffende URI's in de metadata worden opgenomen.
 
 Dit kan als volgt worden opgenomen in de metadata:
 
@@ -154,8 +154,7 @@ Als er voor de HVD data van verschillende generalisatieniveaus,  granulariteit, 
 
 ### Beschrijven van de HVD specifieke metadata in ISO 19119 (INSPIRE) {#409368F9a}
 
-Ruimtelijke dataservices (API’s) waarvan de metadata wordt beschreven conform het Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0 kunnen hiermee voldoen aan vereisten rondom metadata uit de Uitvoeringsverordening HVD. Het is dan wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’ en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie.<br/>
-
+Met het beschrijven van data conform het Nederlands metadata profiel op ISO 19119 voor services versie 2.1.0 kan aan de HVD vereisten voor metadata worden voldaan. Het is dan wel noodzakelijk dat de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. Het gaat daarbij in ieder geval om de aanduiding van ‘high value dataset’, HVD subthema en daarnaast onder andere om contactinformatie en de verwijzing naar verplichte documentatie, zoals beschreven in <a href='https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/' target='_blank'>DCAT-AP-HVD</a>. Dit kan zoals hieronder beschreven in bestaande ISO 19119 metadata-elementen opgenomen worden.<br/>
 <br/>
 
 <B><I>De aanduiding 'high value dataset'</i></B>
@@ -164,7 +163,7 @@ Het opnemen van de aanduiding ‘high value dataset’ en het aangeven van het H
 
 Voor de aanduiding ‘high value dataset' moet daarvoor de ELI `http://data.europa.eu/eli/reg_impl/2023/138/oj` opgenomen worden.<br/>
 
-Het trefwoord voor het HVD-thema en subthema moet een waarde zijn uit <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category" target="_blank">High-value dataset categories</a>. Gebruik de meest specifieke toepasselijke HVD-categorie. Als meerdere categorieën van toepassing zijn, moeten deze afzonderlijk worden opgenomen. De verwijzing naar de categorieën en de bijbehorende waardelijst moet via de betreffende URI's in de metadata worden opgenomen.
+Het trefwoord voor het HVD-thema en subthema moet een waarde zijn uit <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category" target="_blank">High-value dataset categories</a>. Gebruik de meest specifieke HVD-categorie. Als meerdere categorieën van toepassing zijn, moeten deze afzonderlijk worden opgenomen. De verwijzing naar de categorieën en de bijbehorende waardelijst moet via de betreffende URI's in de metadata worden opgenomen.
 
 Dit kan als volgt worden opgenomen in de metadata:
 
