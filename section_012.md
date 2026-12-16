@@ -14,7 +14,7 @@ Hieronder staat een korte checklist van alle stappen die een dataprovider dient 
 <li>Maak de metadata in orde en publiceer deze volgens de vereisten:
   <ol><li>Zorg dat de metadata voldoet aan de algemene metadata vereisten die voor alle datasets gelden die onder HVD vallen (zie <a href='#650CD6EF'>4.2</a>).</li>
   <li>Check de vereisten die aan de metadata worden gesteld bij het betreffende HVD thema (zie 5.2 t/m 10.2). Zorg dat de metadata ook aan die vereisten voldoet.</li>
-    <li>Controleer of de dataset correct als HVD is aangeduid in de metadata, inclusief de meest specifieke toepasselijke HVD-categorie, en als HVD vindbaar is op <a href='https://data.europa.eu/'>data.europa.eu</a>.</li>
+    <li>Controleer met behulp van de [HVD Reporting Tool](https://data.europa.eu/apps/hvd-reporting-tool/index.html) of de metadata  voldoet aan de HVD vereisten.</li>    
 </ol>
   <br/>
 </li>
