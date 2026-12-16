@@ -42,31 +42,20 @@ Ten behoeve van de Europese INSPIRE regelgeving is ook een metadata profiel opge
 
 Beide profielen staan op de <a href='https://forumstandaardisatie.nl/open-standaarden/' target='_blank'>Pas-toe-of-leg-uit-lijst</a> van het College Standaardisatie.<br/>
 
-Voor ruimtelijke data en dataservices die conform deze metadata profielen de datasets en services (API’s) beschrijven, kunnen hiermee voldoen aan vereisten rondom metadata uit de <a href='https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138' target='_blank'>Uitvoeringsverordening HVD</a>. Daarvoor is het wel noodzakelijk de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen. (zie ook <a href='#409368F9'>Beschrijven van de HVD specifieke metadata in ISO 19115</a>).<br/>
+Voor ruimtelijke data en dataservices die conform deze metadata profielen de datasets en services (API’s) beschrijven, kunnen hiermee voldoen aan vereisten rondom metadata uit de <a href='https://eur-lex.europa.eu/legal-content/NL/TXT/HTML/?uri=CELEX:32023R0138' target='_blank'>Uitvoeringsverordening HVD</a>. Daarvoor is het wel noodzakelijk de specifieke extra informatie voor HVD ook in de metadata wordt opgenomen, zie ook <a href='#409368F9'>Beschrijven van de HVD specifieke metadata in ISO 19115</a>).<br/>
 
 De metadata kan voor andere domeinen conform andere bestaande normen (standaarden en profielen) beschikbaar worden gemaakt. Als er geen gangbare, domein specifieke metadata standaard is, kan de metadata aangemaakt worden conform DCAT-AP-NL.<br/>
 
-### Standaard voor het uitwisselen van metadata tussen metadata portalen {#65FBDE9D}
+### HVD metadata publiceren {#65FBDE9D}
 
-In Europa is het applicatie profiel (<A href='https://semiceu.github.io/DCAT-AP/releases/3.0.1' target='_blank'>DCAT-AP</a>) ontwikkeld op de internationale DCAT standaard, voor het uitwisselen van metadata tussen Europese dataportalen. De transformatie van geo- en INSPIRE-metadata conform de Nederlandse profielen op ISO 19115 en ISO 19119 naar DCAT wordt uitgevoerd op catalogus- of dataportaalniveau. Individuele metadatabeheerders hoeven deze transformatie niet zelf uit te voeren. Zij blijven wel verantwoordelijk voor het correct en volledig opnemen van de HVD-specifieke informatie in de bronmetadata.
+HVD metadata dient gepubliceerd te zijn op [data.europa.eu](https://data.europa.eu/). Data.europa.eu harvest daarvoor nationale portalen en transformeert de metadata als deze conform een andere standaard is vastgelegd naar DCAT-AP-HVD.
+
+Het applicatie profiel (<A href='https://semiceu.github.io/DCAT-AP/releases/3.0.1' target='_blank'>DCAT-AP</a>) is ontwikkeld op de internationale DCAT standaard, voor het uitwisselen van metadata tussen Europese dataportalen. De transformatie van geo- en INSPIRE-metadata conform de Nederlandse profielen op ISO 19115 en ISO 19119 naar DCAT wordt uitgevoerd op catalogus- of dataportaalniveau. Individuele metadatabeheerders hoeven deze transformatie niet zelf uit te voeren. Zij blijven wel verantwoordelijk voor het correct en volledig opnemen van de HVD-specifieke informatie in de bronmetadata.
 
 Voor het uitwisselen van de HVD specifieke metadata is een extensie op DCAT-AP gemaakt, <a href='https://semiceu.github.io/DCAT-AP/releases/3.0.1-hvd/' target='_blank'>DCAT-AP-HVD</a>, zodat daarmee ook aan de vereisten vanuit de uitvoeringsverordening voor hoogwaardige datasets kan worden voldaan.
 
 Er is voor het geo-domein op Europees niveau ook een applicatie profiel gemaakt; <a href='https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0/' target='_blank'>geoDCAT-AP</a> waarmee het mogelijk wordt om de domein specifieke metadata, zoals de ISO 19115 metadata voor ruimtelijke data, te transformeren naar het generieke DCAT-AP met daarop domein specifieke extenties. Hiermee is echter niet de transformatie voor de specifieke voor HVD vereiste elementen meegenomen, daarvoor zal de extentie op DCAT-AP voor HVD aanvullend moeten worden toegepast. Ook voor andere domeinen zijn er Europese extenties, zoals voor statistiek, mobility en gezondheid.<br/>
 
-**Aanvullende metadata-eisen voor HVD**
-
-DCAT-AP HVD is afgestemd op DCAT-AP 3.0.1. Voor de Europese monitoring en rapportage is het van belang dat de metadata de vereiste HVD-informatie bevatten.
-
-De belangrijkste aandachtspunten zijn:
-
-- **HVD-categorie:** datasets en bijbehorende API's moeten worden aangeduid met de meest specifieke toepasselijke HVD-categorie. Deze aanduiding is verplicht.
-- **Titel en beschrijving:** de metadata moeten een titel en beschrijving van de dataset bevatten. Voor de Europese HVD-rapportage zijn ook Engelstalige versies vereist.
-- **Uitwisseling van metadata:** de metadata worden via de nationale dataportalen uitgewisseld met data.europa.eu, waar ze worden gebruikt voor de Europese monitoring en rapportage.
-
-Dataproviders dienen ervoor te zorgen dat de HVD-specifieke informatie correct in de bronmetadata is opgenomen en kunnen op [data.europa.eu](https://data.europa.eu/) controleren of hun datasets als HVD herkenbaar en vindbaar zijn.
-
-Zie ook [hoofdstuk 11: Monitoring en rapportage](#04CFC1BA).
 
 ### DCAT-AP-NL {#6E5518C4}
 
