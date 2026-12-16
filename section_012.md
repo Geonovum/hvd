@@ -19,7 +19,6 @@ Hieronder staat een korte checklist van alle stappen die een dataprovider dient 
   <br/>
 </li>
 
-</li>
 <li>Stel de dataset en bijbehorende documentatie beschikbaar volgens de vereisten:
   <ol><li>Zorg dat wordt voldaan aan de algemene vereisten die gelden voor alle datasets van alle thema’s (zie <a href='#37E1B35B'>4.3</a>).</li>
 <li>Check bij het betreffende thema of de dataset via een API en bulkdownload of via een van beide beschikbaar gesteld moet worden (zie 5.3 t/m 10.3). </li>
